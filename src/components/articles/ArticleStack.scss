@@ -1,0 +1,134 @@
+@import "/src/styles/extend.scss";
+
+div.article-stack-items {
+    --grid-template-columns: repeat(6, 1fr);
+    --gap: 10px;
+    --grid-column-gap: 10px;
+    --avatar-size: 75px;
+    --padding: 15px 20px;
+
+    @media (max-width: 1550px) {
+        --grid-template-columns: repeat(5, 1fr);
+    }
+
+    @include media-breakpoint-down(xxl) {
+        --grid-template-columns: repeat(5, 1fr);
+        --avatar-size: 70px;
+        --gap: 8px;
+    }
+
+    @include media-breakpoint-down(xl) {
+        --grid-template-columns: repeat(4, 1fr);
+        --avatar-size: 65px;
+        --gap: 7px;
+    }
+
+    @include media-breakpoint-down(lg) {
+        --grid-template-columns: repeat(4, 1fr);
+    }
+
+    @include media-breakpoint-down(sm) {
+        --grid-template-columns: repeat(3, 1fr);
+        --avatar-size: 60px;
+        --gap: 7px;
+        --padding: 10px 20px;
+    }
+
+    @media (max-width: 450px) {
+        --avatar-size: 60px;
+        --padding: 15px 15px;
+        --gap: 4px;
+    }
+
+    display: grid;
+    grid-template-columns: var(--grid-template-columns);
+    row-gap: var(--gap);
+    column-gap: var(--gap);
+}
+
+div.article-stack-item {
+    background-color: var(--theme-boards-background);
+    border-radius: $standard-border-radius;
+    padding: var(--padding);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+}
+
+div.article-stack-item-avatar {
+    width: var(--avatar-size);
+    height: var(--avatar-size);
+    font-size: calc(var(--avatar-size)*0.7);
+    border-radius: 100%;
+    background-color: transparent;
+    color: var(--theme-primary);
+}
+
+div.article-stack-item-title {
+    font-size: calc(var(--avatar-size)*0.20);
+    margin-top: 8px;
+    text-align: center;
+    color: var(--theme-texts-light);
+}
+
+div.article-stack-item-experience {
+    font-size: calc(var(--avatar-size)*0.19);
+    text-align: center;
+    color: var(--theme-texts-light-3);
+}
+// The stationary grid cell keeps hover stable at the card's lower edge.
+#section-skills .article-stack-items {
+    .stack-logo {
+        display: grid;
+        place-items: center;
+        color: var(--theme-primary);
+
+        svg, &::before { grid-area: 1 / 1; }
+        svg { position: relative; }
+        .python-gold {
+            color: #FFD343;
+            clip-path: polygon(77% 25%, 100% 25%, 100% 100%, 24% 100%, 24% 61%, 27% 55%, 32% 51%, 38% 50%, 64% 50%, 70% 48%, 74% 44%, 77% 38%);
+            opacity: 0;
+        }
+        // Keep lettering readable inside the solid brand marks on either theme.
+        &:is([data-brand="JavaScript"], [data-brand="TypeScript"], [data-brand="CSS"])::before {
+            content: "";
+            width: .9em;
+            height: .55em;
+            align-self: center;
+            transform: translateY(.18em);
+            background: #fff;
+            opacity: 0;
+        }
+        &[data-brand="JavaScript"]::before { background: #151515; }
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+        .article-stack-item {
+            transition: transform 300ms ease-out, box-shadow 300ms ease-out, background-color 300ms ease-out;
+        }
+        .stack-logo { transition: transform 300ms ease-out, color 300ms ease-out; }
+        .stack-logo::before, .python-gold { transition: opacity 300ms ease-out; }
+    }
+
+    @mixin highlight {
+        box-shadow: inset 0 0 0 1px var(--theme-primary), 0 6px 16px rgb(0 0 0 / 12%);
+        .stack-logo {
+            color: var(--brand-color);
+            &::before, .python-gold { opacity: 1; }
+        }
+        @media (prefers-reduced-motion: no-preference) {
+            transform: translateY(-5px);
+            .stack-logo { transform: scale(1.1); }
+        }
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+        .transitionable-item:hover > .article-stack-item,
+        & > .article-stack-item:hover { @include highlight; }
+    }
+    .article-stack-item[data-pressed] { @include highlight; }
+}

@@ -1,0 +1,335 @@
+{
+    "title": {
+        "locales": {
+            "ar": {
+                "title_short": "التقنيات",
+                "title_short_nav": "اللغات البرمجة التي استخدمه",
+                "title_long_prefix": "تعرّف على",
+                "title_long": "{{التقنيات}} التي أستخدمها"
+            },
+            "de": {
+                "title_short": "Technologien",
+                "title_short_nav": "Technologien",
+                "title_long_prefix": "Entdecke",
+                "title_long": "meinen {{Tech-Stack}}"
+            },
+            "en": {
+                "title_short": "Tech Stack",
+                "title_short_nav": "Tech Stack",
+                "title_long_prefix": "Explore",
+                "title_long": "my {{Tech Stack}}"
+            },
+            "es": {
+                "title_short": "Tecnologías",
+                "title_short_nav": "Tecnologías",
+                "title_long_prefix": "Conoce",
+                "title_long": "las {{tecnologías}} que uso"
+            }
+        }
+    },
+    "articles": [
+        {
+            "id": 1,
+            "component": "ArticleStack",
+            "locales": {
+                "ar": {
+                    "category_all": "الكل",
+                    "category_languages": "اللغات البرمجية",
+                    "category_engines": "المحرّكات",
+                    "category_frameworks": "أُطر العمل",
+                    "category_tools": "الأدوات"
+                },
+                "de": {
+                    "category_all": "Alle",
+                    "category_languages": "Sprachen",
+                    "category_engines": "Engines",
+                    "category_frameworks": "Frameworks",
+                    "category_tools": "Werkzeuge"
+                },
+                "en": {
+                    "category_all": "All",
+                    "category_languages": "Languages",
+                    "category_engines": "Engines",
+                    "category_frameworks": "Frameworks",
+                    "category_tools": "Tools"
+                },
+                "es": {
+                    "category_all": "Todas",
+                    "category_languages": "Lenguajes",
+                    "category_engines": "Motores",
+                    "category_frameworks": "Frameworks",
+                    "category_tools": "Herramientas"
+                }
+            },
+            "settings": {
+                "categorize_by": [
+                    "category_languages",
+                    "category_engines",
+                    "category_frameworks"
+                ],
+                "order_items_by": "id",
+                "order_items_sort": "asc"
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "categoryId": "category_languages",
+                    "date": {
+                        "year": null,
+                        "month": null
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "Express"
+                        },
+                        "ar": {
+                            "title": "Express"
+                        }
+                    },
+                    "label": "Express",
+                    "faIconColors": {
+                        "fill": "#FFFFFF",
+                        "fillLight": "#000000"
+                    }
+                },
+                {
+                    "id": 2,
+                    "categoryId": "category_languages",
+                    "faIconColors": {
+                        "fill": "#E34F26"
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "HTML"
+                        },
+                        "ar": {
+                            "title": "HTML"
+                        }
+                    },
+                    "label": "HTML"
+                },
+                {
+                    "id": 3,
+                    "categoryId": "category_languages",
+                    "date": {
+                        "year": null,
+                        "month": null
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "CSS"
+                        },
+                        "ar": {
+                            "title": "CSS"
+                        }
+                    },
+                    "label": "CSS",
+                    "faIconColors": {
+                        "fill": "#663399"
+                    }
+                },
+                {
+                    "id": 4,
+                    "categoryId": "category_languages",
+                    "faIconColors": {
+                        "fill": "#F7DF1E"
+                    },
+                    "date": {
+                        "year": null,
+                        "month": null
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "JavaScript"
+                        },
+                        "ar": {
+                            "title": "JavaScript"
+                        }
+                    },
+                    "label": "JavaScript"
+                },
+                {
+                    "id": 5,
+                    "categoryId": "category_languages",
+                    "faIconColors": {
+                        "fill": "#3776AB"
+                    },
+                    "date": {
+                        "year": null,
+                        "month": null
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "Python"
+                        },
+                        "ar": {
+                            "title": "Python"
+                        }
+                    },
+                    "label": "Python"
+                },
+                {
+                    "id": 6,
+                    "categoryId": "category_languages",
+                    "date": {
+                        "year": null,
+                        "month": null
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "postgreSQL"
+                        },
+                        "ar": {
+                            "title": "postgreSQL"
+                        }
+                    },
+                    "label": "PostgreSQL",
+                    "faIconColors": {
+                        "fill": "#336791"
+                    }
+                },
+                {
+                    "id": 7,
+                    "categoryId": "category_languages",
+                    "faIconColors": {
+                        "fill": "#3178C6"
+                    },
+                    "date": {
+                        "year": null,
+                        "month": null
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "TypeScript"
+                        },
+                        "ar": {
+                            "title": "TypeScript"
+                        }
+                    },
+                    "label": "TypeScript"
+                },
+                {
+                    "id": 8,
+                    "categoryId": "category_frameworks",
+                    "faIconColors": {
+                        "fill": "#61DAFB"
+                    },
+                    "date": {
+                        "year": null,
+                        "month": null
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "React"
+                        },
+                        "ar": {
+                            "title": "React"
+                        }
+                    },
+                    "label": "React"
+                },
+                {
+                    "id": 9,
+                    "categoryId": "category_frameworks",
+                    "faIconColors": {
+                        "fill": "#5FA04E"
+                    },
+                    "date": {
+                        "year": null,
+                        "month": null
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "Node.js"
+                        },
+                        "ar": {
+                            "title": "Node.js"
+                        }
+                    },
+                    "label": "Node.js"
+                },
+                {
+                    "id": 10,
+                    "categoryId": "category_languages",
+                    "faIconColors": {
+                        "fill": "#F05032"
+                    },
+                    "date": {
+                        "year": null,
+                        "month": null
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "GIT"
+                        },
+                        "ar": {
+                            "title": "GIT"
+                        }
+                    },
+                    "label": "Git"
+                },
+                {
+                    "id": 11,
+                    "categoryId": "category_languages",
+                    "faIconColors": {
+                        "fill": "#F29111"
+                    },
+                    "date": {
+                        "year": null,
+                        "month": null
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "SQL"
+                        },
+                        "ar": {
+                            "title": "SQL"
+                        }
+                    },
+                    "label": "SQL"
+                },
+                {
+                    "id": 12,
+                    "categoryId": "category_languages",
+                    "faIconColors": {
+                        "fill": "#FFFFFF",
+                        "fillLight": "#181717"
+                    },
+                    "date": {
+                        "year": null,
+                        "month": null
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "GItHub"
+                        },
+                        "ar": {
+                            "title": "GItHub"
+                        }
+                    },
+                    "label": "GitHub"
+                },
+                {
+                    "id": 13,
+                    "categoryId": "category_languages",
+                    "faIconColors": {
+                        "fill": "#2496ED"
+                    },
+                    "date": {
+                        "year": null,
+                        "month": null
+                    },
+                    "locales": {
+                        "en": {
+                            "title": "Docker"
+                        },
+                        "ar": {
+                            "title": "Docker"
+                        }
+                    },
+                    "label": "Docker"
+                }
+            ]
+        }
+    ]
+}

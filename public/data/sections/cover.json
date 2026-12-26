@@ -1,0 +1,308 @@
+{
+    "title": {
+        "locales": {
+            "ar": {
+                "title_short": " بتول الأحمد",
+                "title_short_nav": "نبذة عني",
+                "title_long_prefix": "",
+                "title_long": " {{بتول الأحمد}}"
+            },
+            "de": {
+                "title_short": " Ich bin Batoul Al-Ahmad",
+                "title_short_nav": " über mich",
+                "title_long_prefix": "",
+                "title_long": "Ich bin {{Batoul Al-Ahmad}}"
+            },
+            "en": {
+                "title_short": "I’m Batoul Al-Ahmad",
+                "title_short_nav": "About me",
+                "title_long_prefix": "",
+                "title_long": "I’m {{Batoul Al-Ahmad}}"
+            },
+            "es": {
+                "title_short": "Soy Batoul Al-Ahmad",
+                "title_short_nav": " Sobre mí",
+                "title_long_prefix": "",
+                "title_long": "Soy {{Batoul Al-Ahmad}}"
+            }
+        }
+    },
+    "articles": [
+        {
+            "id": 1,
+            "component": "ArticleInlineList",
+            "locales": {},
+            "settings": {
+                "order_items_by": "id",
+                "order_items_sort": "asc",
+                "display_as_list_if_width_is_lower_than": 380
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "label": "Deutschland – dinslaken",
+                    "link": {
+                        "href": "",
+                        "tooltipString": ""
+                    },
+                    "faIcon": "pi pi-map-marker",
+                    "locales": {
+                        "ar": {
+                            "label": "Deutschland -dinslaken "
+                        }
+                    }
+                },
+                {
+                    "id": 2,
+                    "label": "batulalahmadsksjwjw@gmail.com",
+                    "link": {
+                        "href": "mailto:batulalahmadsksjwjw@gmail.com",
+                        "tooltipString": "email_me"
+                    },
+                    "faIcon": "fa-regular fa-envelope"
+                },
+                {
+                    "id": 3,
+                    "label": "@batulalahmad",
+                    "link": {
+                        "href": "https://www.linkedin.com/in/batoul-al-ahmad-39942443a",
+                        "tooltipString": "connect_with_me"
+                    },
+                    "faIcon": "fa-brands fa-linkedin",
+                    "locales": {
+                        "ar": {
+                            "label": "<bdi dir=\"ltr\">@batulalahmad</bdi>"
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "component": "ArticleText",
+            "locales": {
+                "ar": {
+                    "title": "{{نبذة}} عنّي"
+                },
+                "de": {
+                    "title": "{{Über}} mich"
+                },
+                "en": {
+                    "title": "{{About}} me"
+                },
+                "es": {
+                    "title": "{{Sobre}} mí"
+                }
+            },
+            "settings": {
+                "order_items_by": "id",
+                "order_items_sort": "asc"
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "img": "images/content/cover-page-text-image.png",
+                    "faIcon": "",
+                    "faIconColors": {
+                        "bg": "",
+                        "fill": "",
+                        "fillLight": ""
+                    },
+                    "locales": {
+                        "ar": {
+                            "text": "<div dir=\"rtl\"><p>أنا بتول الأحمد، مطوّرة حلول رقمية متخصصة في بناء المواقع والتطبيقات الذكية، وتطوير وكلاء الذكاء الاصطناعي (AI Agents) وأتمتة العمليات التجارية باستخدام التقنيات الحديثة.</p><p>عملت على مشاريع في قطاعات متنوعة، بدءاً من المتاجر الإلكترونية وصولاً إلى أنظمة المحاسبة السحابية، مما منحني خبرة في فهم احتياجات الأعمال وتحويلها إلى حلول تقنية عملية وقابلة للتوسع.</p><p>أجمع بين البرمجة والذكاء الاصطناعي وفهم احتياجات العملاء، بهدف تطوير حلول تساعد الشركات على تحسين كفاءة أعمالها، وتوفير الوقت، وتقديم تجربة رقمية أفضل لعملائها.</p><p>بالنسبة لي، التكنولوجيا ليست مجرد أدوات برمجية، بل وسيلة لصناعة قيمة حقيقية للأعمال.</p><h3>لنحوّل فكرتك إلى موقع جاهز للاستخدام</h3><p>أصمّم وأطوّر مواقع ويب تفاعلية وسهلة الاستخدام، بواجهات تناسب هوية مشروعك وتساعد زوّارك على الوصول إلى ما يبحثون عنه بسهولة، على الهاتف والكمبيوتر.</p><p>إذا كنت بحاجة إلى موقع جديد أو ترغب في تحسين موقعك الحالي، أساعدك على تحديد الصفحات والميزات التي تحتاجها، ثم أعمل على تصميمها وتنفيذها.</p><div class=\"mb-3\"><a class=\"btn btn-primary\" href=\"#contact\">أخبرني عن مشروعك</a></div><h3>التقنيات التي أستخدمها</h3><h4>تطوير الواجهات الأمامية (Front-end)</h4><p>أبني صفحات متجاوبة وأضيف التفاعل اللي بيستخدمه الزائر.<br><bdi dir=\"ltr\">HTML · CSS · JavaScript · React</bdi></p><h4>تطوير الواجهات الخلفية (Back-end)</h4><p>أطوّر منطق الخادم وواجهات API اللي بتربط الموقع بالبيانات.<br><bdi dir=\"ltr\">JavaScript · Node.js · Express.js</bdi></p><h4>قواعد البيانات (Databases)</h4><p>أستخدم SQL لتنظيم البيانات والاستعلام عنها في PostgreSQL.<br><bdi dir=\"ltr\">SQL · PostgreSQL</bdi></p><h4>أدوات التطوير (Developer Tools)</h4><p>أستخدم Git وGitHub لإدارة الكود، وDocker لتشغيل المشروع ضمن بيئة معزولة.<br><bdi dir=\"ltr\">Git · GitHub · Docker</bdi></p><h3>يمكنك التواصل معي</h3><p>يسعدني أن أسمع عن مشروعك وما ترغب في تطويره. راسلني عبر صفحة التواصل لنناقش احتياجاتك ونحدّد الخطوة الأولى.</p></div>"
+                        },
+                        "de": {
+                            "text": "<div><p>Ich bin Batoul Al-Ahmad und entwickle digitale Lösungen. Ich bin auf intelligente Websites und Anwendungen, die Entwicklung von KI-Agenten (AI Agents) und die Automatisierung von Geschäftsprozessen mit modernen Technologien spezialisiert.</p><p>Ich habe an Projekten in verschiedenen Branchen gearbeitet, von Onlineshops bis hin zu cloudbasierten Buchhaltungssystemen. Dabei habe ich gelernt, geschäftliche Anforderungen zu verstehen und in praktische, skalierbare technische Lösungen umzusetzen.</p><p>Ich verbinde Programmierung und künstliche Intelligenz mit einem Verständnis für die Bedürfnisse meiner Kunden. So entwickle ich Lösungen, mit denen Unternehmen effizienter arbeiten, Zeit sparen und ihren Kunden ein besseres digitales Erlebnis bieten können.</p><p>Für mich ist Technologie mehr als eine Sammlung von Softwarewerkzeugen. Sie ist ein Mittel, um echten Mehrwert für Unternehmen zu schaffen.</p><h3>Machen wir aus deiner Idee eine einsatzbereite Website</h3><p>Ich gestalte und entwickle interaktive, benutzerfreundliche Websites. Die Oberfläche passt zu deinem Projekt und hilft deinen Besucherinnen und Besuchern, auf dem Smartphone oder Computer schnell zu finden, was sie suchen.</p><p>Ob du eine neue Website brauchst oder deine bestehende verbessern möchtest, ich helfe dir, die passenden Seiten und Funktionen zu bestimmen. Anschließend gestalte ich sie und setze sie um.</p><div class=\"mb-3\"><a class=\"btn btn-primary\" href=\"#contact\">Erzähl mir von deinem Projekt</a></div><h3>Technologien, die ich nutze</h3><h4>Frontend-Entwicklung</h4><p>Ich entwickle responsive Seiten und setze interaktive Funktionen für Besucher um.<br><bdi dir=\"ltr\">HTML · CSS · JavaScript · React</bdi></p><h4>Backend-Entwicklung</h4><p>Ich entwickle die Serverlogik und APIs, die die Website mit ihren Daten verbinden.<br><bdi dir=\"ltr\">JavaScript · Node.js · Express.js</bdi></p><h4>Datenbanken</h4><p>Mit SQL organisiere ich Daten und frage sie in PostgreSQL ab.<br><bdi dir=\"ltr\">SQL · PostgreSQL</bdi></p><h4>Entwicklungswerkzeuge</h4><p>Ich verwalte den Code mit Git und GitHub und nutze Docker, um das Projekt in einer isolierten Umgebung auszuführen.<br><bdi dir=\"ltr\">Git · GitHub · Docker</bdi></p><h3>So erreichst du mich</h3><p>Ich würde gerne mehr über dein Projekt erfahren und darüber, was du entwickeln möchtest. Schreib mir über die Kontaktseite, damit wir deine Anforderungen besprechen und den ersten Schritt festlegen können.</p></div>"
+                        },
+                        "en": {
+                            "text": "<div><p>I’m Batoul Al-Ahmad, a digital solutions developer specializing in building intelligent websites and applications, developing AI agents, and automating business processes using modern technologies.</p><p>I’ve worked on projects across different sectors, from e-commerce stores to cloud accounting systems. This has given me experience in understanding business needs and turning them into practical, scalable technical solutions.</p><p>I combine programming and artificial intelligence with an understanding of what clients need. My goal is to build solutions that help companies operate more efficiently, save time, and offer their customers a better digital experience.</p><p>To me, technology is more than a set of software tools. It’s a way to create real value for businesses.</p><h3>Let’s turn your idea into a website that’s ready to use</h3><p>I design and build interactive, easy-to-use websites with interfaces that reflect your project’s identity and help visitors find what they’re looking for on phones and computers.</p><p>If you need a new website or want to improve your current one, I’ll help you identify the pages and features you need, then design and build them.</p><div class=\"mb-3\"><a class=\"btn btn-primary\" href=\"#contact\">Tell me about your project</a></div><h3>Technologies I use</h3><h4>Front-end Development</h4><p>I build responsive pages and add the interactive features visitors use.<br><bdi dir=\"ltr\">HTML · CSS · JavaScript · React</bdi></p><h4>Back-end Development</h4><p>I develop the server logic and APIs that connect the website to its data.<br><bdi dir=\"ltr\">JavaScript · Node.js · Express.js</bdi></p><h4>Databases</h4><p>I use SQL to organize and query data in PostgreSQL.<br><bdi dir=\"ltr\">SQL · PostgreSQL</bdi></p><h4>Developer Tools</h4><p>I use Git and GitHub to manage code, and Docker to run the project in an isolated environment.<br><bdi dir=\"ltr\">Git · GitHub · Docker</bdi></p><h3>Get in touch</h3><p>I’d love to hear about your project and what you’d like to develop. Send me a message through the contact page so we can discuss your needs and decide on the first step.</p></div>"
+                        },
+                        "es": {
+                            "text": "<div><p>Soy Batoul Al-Ahmad, desarrolladora de soluciones digitales especializada en crear sitios web y aplicaciones inteligentes, desarrollar agentes de inteligencia artificial (AI Agents) y automatizar procesos empresariales con tecnologías modernas.</p><p>He trabajado en proyectos de distintos sectores, desde tiendas en línea hasta sistemas de contabilidad en la nube. Esto me ha dado experiencia para comprender las necesidades de los negocios y convertirlas en soluciones tecnológicas prácticas y escalables.</p><p>Combino la programación y la inteligencia artificial con una comprensión de las necesidades de los clientes. Mi objetivo es desarrollar soluciones que ayuden a las empresas a trabajar con mayor eficiencia, ahorrar tiempo y ofrecer una mejor experiencia digital a sus clientes.</p><p>Para mí, la tecnología va más allá de las herramientas de software. Es una forma de generar valor real para las empresas.</p><h3>Convirtamos tu idea en un sitio web listo para usar</h3><p>Diseño y desarrollo sitios web interactivos y fáciles de usar, con interfaces que reflejan la identidad de tu proyecto y ayudan a tus visitantes a encontrar lo que buscan tanto en móviles como en ordenadores.</p><p>Si necesitas un sitio web nuevo o quieres mejorar el que ya tienes, te ayudo a definir las páginas y funciones que necesitas y luego las diseño y desarrollo.</p><div class=\"mb-3\"><a class=\"btn btn-primary\" href=\"#contact\">Cuéntame sobre tu proyecto</a></div><h3>Tecnologías que uso</h3><h4>Desarrollo front-end</h4><p>Creo páginas adaptables y añado las funciones interactivas que usan los visitantes.<br><bdi dir=\"ltr\">HTML · CSS · JavaScript · React</bdi></p><h4>Desarrollo back-end</h4><p>Desarrollo la lógica del servidor y las API que conectan el sitio con los datos.<br><bdi dir=\"ltr\">JavaScript · Node.js · Express.js</bdi></p><h4>Bases de datos</h4><p>Uso SQL para organizar y consultar datos en PostgreSQL.<br><bdi dir=\"ltr\">SQL · PostgreSQL</bdi></p><h4>Herramientas de desarrollo</h4><p>Uso Git y GitHub para gestionar el código, y Docker para ejecutar el proyecto en un entorno aislado.<br><bdi dir=\"ltr\">Git · GitHub · Docker</bdi></p><h3>Ponte en contacto conmigo</h3><p>Me encantaría conocer tu proyecto y saber qué te gustaría desarrollar. Escríbeme a través de la página de contacto para hablar de lo que necesitas y definir el primer paso.</p></div>"
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "component": "ArticleCards",
+            "locales": {
+                "ar": {
+                    "title": "{{شهاداتي}}"
+                },
+                "de": {
+                    "title": "Meine {{Zertifikate}}"
+                },
+                "en": {
+                    "title": "My {{Certifications}}"
+                },
+                "es": {
+                    "title": "Mis {{certificaciones}}"
+                }
+            },
+            "settings": {
+                "order_items_by": "date",
+                "order_items_sort": "desc"
+            },
+            "items": []
+        },
+        {
+            "id": 4,
+            "component": "ArticleSkills",
+            "locales": {
+                "ar": {
+                    "title": "{{اللغات}} التي أتحدثها"
+                },
+                "de": {
+                    "title": "{{Sprachen}}, die ich spreche"
+                },
+                "en": {
+                    "title": "{{Languages}} I speak"
+                },
+                "es": {
+                    "title": "{{Idiomas}} que hablo"
+                }
+            },
+            "settings": {
+                "max_items_per_row": 1,
+                "max_rows_collapse_threshold": 6,
+                "order_items_by": "id",
+                "order_items_sort": "asc",
+                "round_icons": true
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "img": "images/flags/en-us.png",
+                    "faIcon": "",
+                    "faIconColors": {
+                        "bg": "",
+                        "fill": ""
+                    },
+                    "date": {
+                        "year": null,
+                        "month": null
+                    },
+                    "percentage": null,
+                    "locales": {
+                        "ar": {
+                            "title": "الإنجليزية",
+                            "text": "أستخدم الإنجليزية في المحادثة والكتابة.",
+                            "level": "مستواي"
+                        },
+                        "de": {
+                            "title": "Englisch",
+                            "text": "Ich nutze Englisch mündlich und schriftlich.",
+                            "level": "Mein Niveau"
+                        },
+                        "en": {
+                            "title": "English",
+                            "text": "I use English in conversation and writing.",
+                            "level": "My level"
+                        },
+                        "es": {
+                            "title": "Inglés",
+                            "text": "Uso el inglés para conversar y escribir.",
+                            "level": "Mi nivel"
+                        }
+                    }
+                },
+                {
+                    "id": 1,
+                    "img": "images/flags/sy.svg",
+                    "date": {
+                        "year": null,
+                        "month": null
+                    },
+                    "percentage": null,
+                    "locales": {
+                        "ar": {
+                            "title": "العربية",
+                            "text": "العربية لغتي الأم.",
+                            "level": "اللغة الأم"
+                        },
+                        "de": {
+                            "title": "Arabisch",
+                            "text": "Arabisch ist meine Muttersprache.",
+                            "level": "Muttersprache"
+                        },
+                        "en": {
+                            "title": "Arabic",
+                            "text": "Arabic is my native language.",
+                            "level": "Native"
+                        },
+                        "es": {
+                            "title": "Árabe",
+                            "text": "El árabe es mi lengua materna.",
+                            "level": "Nativo"
+                        }
+                    }
+                },
+                {
+                    "id": 2,
+                    "img": "images/flags/de.png",
+                    "date": {
+                        "year": null,
+                        "month": null
+                    },
+                    "percentage": null,
+                    "locales": {
+                        "ar": {
+                            "title": "الألمانية",
+                            "text": "أعرف بعض أساسيات اللغة الألمانية.",
+                            "level": "مبتدئة"
+                        },
+                        "de": {
+                            "title": "Deutsch",
+                            "text": "Ich habe Grundkenntnisse in Deutsch.",
+                            "level": "Grundkenntnisse"
+                        },
+                        "en": {
+                            "title": "German",
+                            "text": "I know some basic German.",
+                            "level": "Beginner"
+                        },
+                        "es": {
+                            "title": "Alemán",
+                            "text": "Tengo conocimientos básicos de alemán.",
+                            "level": "Principiante"
+                        }
+                    }
+                },
+                {
+                    "id": 3,
+                    "img": "images/flags/es.png",
+                    "date": {
+                        "year": null,
+                        "month": null
+                    },
+                    "percentage": null,
+                    "locales": {
+                        "ar": {
+                            "title": "الإسبانية",
+                            "text": "أعرف بعض أساسيات اللغة الإسبانية.",
+                            "level": "مبتدئة"
+                        },
+                        "de": {
+                            "title": "Spanisch",
+                            "text": "Ich habe Grundkenntnisse in Spanisch.",
+                            "level": "Grundkenntnisse"
+                        },
+                        "en": {
+                            "title": "Spanish",
+                            "text": "I know some basic Spanish.",
+                            "level": "Beginner"
+                        },
+                        "es": {
+                            "title": "Español",
+                            "text": "Tengo conocimientos básicos de español.",
+                            "level": "Principiante"
+                        }
+                    }
+                }
+            ]
+        }
+    ]
+}

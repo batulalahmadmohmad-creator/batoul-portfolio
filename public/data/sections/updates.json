@@ -1,0 +1,153 @@
+{
+    "title": {
+        "locales": {
+            "ar": {
+                "title_short": "آخر المستجدات",
+                "title_short_nav": "آخر المستجدات",
+                "title_long_prefix": "اطّلع على",
+                "title_long": "{{آخر المستجدات}}"
+            },
+            "de": {
+                "title_short": "Aktuelles",
+                "title_short_nav": "Aktuelles",
+                "title_long_prefix": "Ein Blick auf",
+                "title_long": "meine {{Neuigkeiten}}"
+            },
+            "en": {
+                "title_short": "Updates",
+                "title_short_nav": "Updates",
+                "title_long_prefix": "Take a look at my",
+                "title_long": "Recent {{Updates}}"
+            },
+            "es": {
+                "title_short": "Novedades",
+                "title_short_nav": "Novedades",
+                "title_long_prefix": "Un vistazo a",
+                "title_long": "mis últimas {{novedades}}"
+            }
+        }
+    },
+    "articles": [
+        {
+            "id": 2,
+            "component": "ArticleThread",
+            "locales": {
+                "ar": {
+                    "title": "{{التعلّم}} والمشاريع"
+                },
+                "de": {
+                    "title": "{{Lernen}} und Projekte"
+                },
+                "en": {
+                    "title": "{{Learning}} and Projects"
+                },
+                "es": {
+                    "title": "{{Aprendizaje}} y proyectos"
+                }
+            },
+            "settings": {
+                "max_rows_collapse_threshold": 3,
+                "order_items_by": "id",
+                "order_items_sort": "asc"
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "img": "images/content/irad-academy.png",
+                    "locales": {
+                        "ar": {
+                            "title": "دورة تطوير الويب – أكاديمية إراد",
+                            "text": "التحقت بدورة تدريبية متخصصة في تطوير الويب Full Stack في أكاديمية إراد، اكتسبت خلالها مهارات تطوير الواجهات الأمامية والخلفية والتعامل مع قواعد البيانات، بالإضافة إلى التطبيق العملي من خلال بناء مشاريع ويب."
+                        },
+                        "en": {
+                            "title": "Web development course – IRAD Academy",
+                            "text": "I enrolled in a full-stack web development course at IRAD Academy. I learned to build front ends and back ends, work with databases and apply those skills in hands-on web projects."
+                        },
+                        "de": {
+                            "title": "Webentwicklungskurs an der IRAD Academy",
+                            "text": "In einem Kurs für Full-Stack-Webentwicklung an der IRAD Academy habe ich gelernt, Frontends und Backends zu entwickeln und mit Datenbanken zu arbeiten. In eigenen Webprojekten konnte ich das Gelernte direkt anwenden."
+                        },
+                        "es": {
+                            "title": "Curso de desarrollo web en IRAD Academy",
+                            "text": "Me inscribí en un curso de desarrollo web full stack en IRAD Academy. Aprendí a desarrollar el frontend y el backend, a trabajar con bases de datos y a aplicar estos conocimientos en proyectos web."
+                        }
+                    }
+                },
+                {
+                    "id": 2,
+                    "faIcon": "fa-solid fa-code",
+                    "locales": {
+                        "ar": {
+                            "title": "مشروع التخرج – قيد العمل",
+                            "text": "أعمل حاليًا على تطوير مشروع تخرجي CarePoint، وهو نظام إلكتروني لحجز المواعيد الطبية وإدارة حسابات الأطباء والمرضى، أطبق من خلاله المهارات التي اكتسبتها في تطوير الويب Full Stack.",
+                            "tags": [
+                                "React",
+                                "JavaScript",
+                                "Node.js",
+                                "Express",
+                                "PostgreSQL"
+                            ]
+                        },
+                        "en": {
+                            "title": "Graduation project – In progress",
+                            "text": "I’m developing CarePoint for my graduation project. It’s a web application for booking medical appointments and managing doctor and patient accounts. The project lets me put my full-stack development skills into practice.",
+                            "tags": [
+                                "React",
+                                "JavaScript",
+                                "Node.js",
+                                "Express",
+                                "PostgreSQL"
+                            ]
+                        },
+                        "de": {
+                            "title": "Abschlussprojekt – In Arbeit",
+                            "text": "Für mein Abschlussprojekt entwickle ich CarePoint, eine Webanwendung zur Buchung von Arztterminen und zur Verwaltung von Arzt- und Patientenkonten. Dabei setze ich meine Kenntnisse in der Full-Stack-Webentwicklung ein.",
+                            "tags": [
+                                "React",
+                                "JavaScript",
+                                "Node.js",
+                                "Express",
+                                "PostgreSQL"
+                            ]
+                        },
+                        "es": {
+                            "title": "Proyecto de fin de estudios – En desarrollo",
+                            "text": "Estoy desarrollando CarePoint como proyecto de fin de estudios. Es una aplicación web para reservar citas médicas y gestionar las cuentas de médicos y pacientes. Con este proyecto pongo en práctica mis conocimientos de desarrollo web full stack.",
+                            "tags": [
+                                "React",
+                                "JavaScript",
+                                "Node.js",
+                                "Express",
+                                "PostgreSQL"
+                            ]
+                        }
+                    },
+                    "img": "images/content/carepoint.png",
+                    "imageLayout": "cover"
+                },
+                {
+                    "id": 3,
+                    "faIcon": "fa-solid fa-graduation-cap",
+                    "locales": {
+                        "ar": {
+                            "title": "دورات إضافية عبر الإنترنت",
+                            "text": "تابعت دورات تعليمية إضافية عبر الإنترنت لتعزيز مهاراتي البرمجية وتطوير معرفتي بتقنيات تطوير الويب الحديثة، وأواصل التعلم والتطوير الذاتي لمواكبة التقنيات الجديدة وتحسين جودة مشاريعي."
+                        },
+                        "en": {
+                            "title": "Additional online courses",
+                            "text": "I took additional online courses to strengthen my programming skills and learn more about modern web development. I continue to study independently to keep up with new technologies and improve the quality of my projects."
+                        },
+                        "de": {
+                            "title": "Weitere Onlinekurse",
+                            "text": "In weiteren Onlinekursen habe ich meine Programmierkenntnisse vertieft und moderne Webtechnologien kennengelernt. Ich bilde mich selbstständig weiter, um mit neuen Entwicklungen Schritt zu halten und die Qualität meiner Projekte zu verbessern."
+                        },
+                        "es": {
+                            "title": "Otros cursos en línea",
+                            "text": "He seguido otros cursos en línea para reforzar mis habilidades de programación y profundizar en el desarrollo web moderno. Sigo aprendiendo por mi cuenta para mantenerme al día con las nuevas tecnologías y mejorar la calidad de mis proyectos."
+                        }
+                    }
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,72 @@
+/**
+ * @author Ryan Balieiro
+ * @description Dark theme colors.
+ */
+
+@import "theme-variables-builder";
+
+$base-bg: #151515;
+$texts: #FFFFFF;
+$primary: #F5F1E9;
+$secondary: $texts;
+$dark: $base-bg;
+$danger: $texts;
+$muted: $texts;
+$base-bg-light: $base-bg;
+$base-bg-dark: $base-bg;
+$texts-inverted: $base-bg;
+$base-container-bg: $base-bg;
+$base-popover-bg: $base-bg;
+$base-boards: $base-bg;
+$base-info-badges: $base-bg;
+$empty: $base-bg;
+$borders: $primary;
+$scrollbar-track: $base-bg;
+$scrollbar-thumb: $primary;
+
+:root[data-theme="dark"] {
+    @include build-theme(
+        // Theme Config...
+        /** DARK MODE: **/                  true,
+
+        // Base Colors...
+        /** PRIMARY: **/                    $primary,
+        /** SECONDARY: **/                  $secondary,
+        /** DARK: **/                       $dark,
+        /** DANGER: **/                     $danger,
+        /** MUTED: **/                      $muted,
+
+        // Main Layout Colors...
+        /** BG: **/                         $base-bg,
+        /** BG CONTRAST: **/                $base-bg-light,
+        /** BG CONTRAST DARKEN:**/          $base-bg-dark,
+        /** TEXTS: **/                      $texts,
+        /** TEXTS (INVERTED): **/           $texts-inverted,
+
+        // Nav
+        /** NAV MOBILE BG: **/              $empty,
+        /** NAV MOBILE: **/                 $texts,
+        /** NAV MOBILE BORDER: **/          $borders,
+
+        /** NAV MOBILE HOVER BG: **/        $empty,
+        /** NAV MOBILE HOVER: **/           $primary,
+
+        /** NAV MOBILE SELECTED BG: **/     $borders,
+        /** NAV MOBILE SELECTED: **/        $texts-inverted,
+        /** NAV MOBILE SELECTED BORDER: **/ $primary,
+
+        // Main Layout Elements...
+        /** SECTION BG: **/                 $base-container-bg,
+        /** CARD BG: **/                    $base-container-bg,
+        /** POPUPS BG: **/                  $base-popover-bg,
+        /** BOARDS: **/                     $base-boards,
+        /** INFO BADGE BG: **/              $base-info-badges,
+        /** INFO BADGE **/                  $texts,
+        /** EMPTY **/                       $empty,
+
+        // Other Colors...
+        /** DEFAULT BORDERS: **/            $borders,
+        /** SCROLLBAR TRACK: **/            $scrollbar-track,
+        /** SCROLLBAR THUMB: **/            $scrollbar-thumb,
+    );
+}

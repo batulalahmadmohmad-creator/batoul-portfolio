@@ -1,0 +1,127 @@
+{
+    "developerSettings": {
+        "debugMode": false,
+        "fakeEmailRequests": false,
+        "stayOnThePreloaderScreen": false,
+        "version": "1.3.0"
+    },
+    "preloaderSettings": {
+        "enabled": true,
+        "title": "Batul <b>Al Ahmad</b>",
+        "subtitle": "Full-Stack Web Developer",
+        "logoOffset": {
+            "right": 14,
+            "top": -12,
+            "bottom": 4
+        },
+        "locales": {
+            "ar": {
+                "title": "بتول <b>الأحمد</b>",
+                "subtitle": "مطوّرة ويب متكاملة"
+            }
+        }
+    },
+    "templateSettings": {
+        "animatedCursorEnabled": true,
+        "backgroundStyle": "plain",
+        "defaultLanguageId": "en",
+        "defaultThemeId": "mauve-light",
+        "fullscreenEnabled": true,
+        "showSpinnerOnThemeChange": false
+    },
+    "supportedLanguages": [
+        {
+            "name": "العربية",
+            "id": "ar",
+            "flagUrl": "images/flags/sa.png"
+        },
+        {
+            "name": "Deutsch",
+            "id": "de",
+            "flagUrl": "images/flags/de.png"
+        },
+        {
+            "name": "English",
+            "id": "en",
+            "flagUrl": "images/flags/en-us.png"
+        },
+        {
+            "name": "Español",
+            "id": "es",
+            "flagUrl": "images/flags/es.png"
+        }
+    ],
+    "supportedThemes": [
+        {
+            "id": "mauve-light",
+            "palette": "mauve",
+            "icon": "fa-solid fa-sun",
+            "dark": false,
+            "locales": {
+                "ar": {
+                    "name": "الموف الفاتح"
+                },
+                "de": {
+                    "name": "Helles Mauve"
+                },
+                "en": {
+                    "name": "Light Mauve"
+                },
+                "es": {
+                    "name": "Malva claro"
+                }
+            }
+        },
+        {
+            "id": "light",
+            "icon": "fa-solid fa-sun",
+            "dark": false,
+            "locales": {
+                "ar": {
+                    "name": "الوضع الفاتح"
+                },
+                "de": {
+                    "name": "Heller Modus"
+                },
+                "en": {
+                    "name": "Light Mode"
+                },
+                "es": {
+                    "name": "Modo claro"
+                }
+            }
+        }
+    ],
+    "consoleMessageForDevelopers": {
+        "title": "🌸️ Hey there, fellow developer!",
+        "items": [
+            {
+                "description": "This project is a customized version of React Portfolio Template originally developed by Ryan Balieiro."
+            },
+            {
+                "description": "Original Repo:",
+                "list": [
+                    "https://github.com/ryanbalieiro/react-portfolio-template"
+                ]
+            },
+            {
+                "description": "Emily Park's Repo:",
+                "list": [
+                    "https://github.com/ryansandbox/emily-park-react-portfolio"
+                ]
+            },
+            {
+                "description": "Developer Info:",
+                "list": [
+                    "GitHub: https://github.com/ryanbalieiro",
+                    "Website: https://ryanbalieiro.com"
+                ],
+                "listStyle": "bulleted"
+            }
+        ]
+    },
+    "imagesToCache": [
+        "images/svg/logo-small-dark.svg",
+        "images/svg/logo-small-light.svg"
+    ]
+}

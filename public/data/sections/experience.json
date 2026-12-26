@@ -1,0 +1,150 @@
+{
+    "title": {
+        "locales": {
+            "ar": {
+                "title_short": "الخبرة",
+                "title_short_nav": "الخبرة",
+                "title_long_prefix": "لمحة عن",
+                "title_long": "{{خبرتي العملية}}"
+            },
+            "de": {
+                "title_short": "Erfahrung",
+                "title_short_nav": "Erfahrung",
+                "title_long_prefix": "Ein Blick auf",
+                "title_long": "meine {{praktische Erfahrung}}"
+            },
+            "en": {
+                "title_short": "Experience",
+                "title_short_nav": "Experience",
+                "title_long_prefix": "A look at",
+                "title_long": "my {{practical experience}}"
+            },
+            "es": {
+                "title_short": "Experiencia",
+                "title_short_nav": "Experiencia",
+                "title_long_prefix": "Un vistazo a",
+                "title_long": "mi {{experiencia práctica}}"
+            }
+        }
+    },
+    "articles": [
+        {
+            "id": 1,
+            "component": "ArticleTimeline",
+            "locales": {},
+            "settings": {
+                "order_items_by": "id",
+                "order_items_sort": "asc"
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "img": "images/content/luxe-catalog-cover.jpg",
+                    "locales": {
+                        "ar": {
+                            "title": "متجر العطور {{LUXE}}",
+                            "text": "طوّرت واجهة متجر عطور تعرض كتالوج المنتجات وتتيح التصفية حسب الماركة وإضافة المنتجات إلى السلّة."
+                        },
+                        "de": {
+                            "title": "Parfümshop {{LUXE}}",
+                            "text": "Ich entwickelte die Oberfläche eines Parfümshops mit Produktkatalog, Markenfiltern und Warenkorb."
+                        },
+                        "en": {
+                            "title": "{{LUXE}} Perfume Store",
+                            "text": "I built a perfume storefront with a product catalog, brand filters, and a shopping cart."
+                        },
+                        "es": {
+                            "title": "Tienda de perfumes {{LUXE}}",
+                            "text": "Desarrollé la interfaz de una tienda de perfumes con catálogo de productos, filtros por marca y carrito."
+                        }
+                    },
+                    "preview": {
+                        "links": [
+                            {
+                                "href": "https://luxury-perfumes-six.vercel.app/",
+                                "tooltipString": "open_website",
+                                "faIcon": "fa-solid fa-arrow-up-right-from-square"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": 4,
+                    "faIcon": "fa-solid fa-utensils",
+                    "locales": {
+                        "ar": {
+                            "title": "مشاريع ويب للمطاعم – {{Crispy Chicken}}",
+                            "text": "عملت على مشاريع ويب للمطاعم، وركّزت فيها على عرض قائمة الطعام ومعلومات المطعم بطريقة واضحة وسهلة التصفّح على الهاتف والكمبيوتر."
+                        },
+                        "de": {
+                            "title": "Webprojekte für Restaurants – {{Crispy Chicken}}",
+                            "text": "Ich habe an Webprojekten für Restaurants gearbeitet. Dabei habe ich darauf geachtet, Speisekarten und Restaurantinformationen übersichtlich darzustellen und die Navigation auf Smartphones und Computern einfach zu halten."
+                        },
+                        "en": {
+                            "title": "Restaurant Web Projects – {{Crispy Chicken}}",
+                            "text": "I worked on restaurant web projects, focusing on presenting menus and restaurant information clearly and making them easy to browse on phones and computers."
+                        },
+                        "es": {
+                            "title": "Proyectos web para restaurantes – {{Crispy Chicken}}",
+                            "text": "Trabajé en proyectos web para restaurantes, centrándome en mostrar la carta y la información del restaurante con claridad y facilitar la navegación en móviles y ordenadores."
+                        }
+                    },
+                    "img": "images/content/crispy-chicken.png",
+                    "preview": {
+                        "links": [
+                            {
+                                "href": "https://crispy-chicken-gamma.vercel.app/",
+                                "tooltipString": "open_website",
+                                "faIcon": "fa-solid fa-arrow-up-right-from-square"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": 2,
+                    "faIcon": "fa-solid fa-calculator",
+                    "locales": {
+                        "ar": {
+                            "title": "أنظمة {{المحاسبة السحابية}}",
+                            "text": "عملت على مشاريع في مجال المحاسبة السحابية، مع التركيز على فهم احتياجات العمل وتحويلها إلى حلول تقنية عملية."
+                        },
+                        "de": {
+                            "title": "{{Cloud-Buchhaltungssysteme}}",
+                            "text": "Ich arbeitete an Projekten im Bereich Cloud-Buchhaltung und übersetzte geschäftliche Anforderungen in praktische technische Lösungen."
+                        },
+                        "en": {
+                            "title": "{{Cloud Accounting}} Systems",
+                            "text": "I worked on cloud accounting projects, focusing on understanding business needs and turning them into practical technical solutions."
+                        },
+                        "es": {
+                            "title": "Sistemas de {{contabilidad en la nube}}",
+                            "text": "Trabajé en proyectos de contabilidad en la nube, centrándome en comprender las necesidades del negocio y convertirlas en soluciones técnicas prácticas."
+                        }
+                    }
+                },
+                {
+                    "id": 3,
+                    "faIcon": "fa-solid fa-diagram-project",
+                    "locales": {
+                        "ar": {
+                            "title": "وكلاء الذكاء الاصطناعي و{{الأتمتة}}",
+                            "text": "أطوّر وكلاء ذكاء اصطناعي وأعمل على أتمتة العمليات التجارية لتسهيل المهام المتكررة وتوفير الوقت."
+                        },
+                        "de": {
+                            "title": "KI-Agenten und {{Automatisierung}}",
+                            "text": "Ich entwickle KI-Agenten und automatisiere Geschäftsprozesse, um wiederkehrende Aufgaben zu erleichtern und Zeit zu sparen."
+                        },
+                        "en": {
+                            "title": "AI Agents and {{Automation}}",
+                            "text": "I develop AI agents and automate business processes to simplify repetitive tasks and save time."
+                        },
+                        "es": {
+                            "title": "Agentes de IA y {{automatización}}",
+                            "text": "Desarrollo agentes de inteligencia artificial y automatizo procesos empresariales para simplificar tareas repetitivas y ahorrar tiempo."
+                        }
+                    }
+                }
+            ]
+        }
+    ]
+}

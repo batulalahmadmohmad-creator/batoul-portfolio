@@ -1,0 +1,73 @@
+{
+    "name": "Batul Al Ahmad",
+    "profilePictureUrl": "images/content/WhatsApp Image 2026-12-23 at 3.23.02 PM.jpeg",
+    "resumePdfUrl": "Batoul-Al-Ahmad-CV.pdf",
+    "statusCircleVisible": true,
+    "statusCircleVariant": "available",
+    "statusCircleHoverMessage": "status_message_available_for_freelance",
+    "locales": {
+        "en": {
+            "localized_name": "Batul Al Ahmad",
+            "localized_name_stylized": "<img src='images/svg/logo-small-{theme}.svg' style='width:27px; margin-top:-12px; margin-right:9px;'><strong>Batul {{Al Ahmad}}</strong>",
+            "roles": [
+                "Full Stack Web Developer"
+            ],
+            "status_message_available_for_freelance": "Available for freelance work"
+        },
+        "it": {
+            "status_message_available_for_freelance": "Disponibile per assunzioni!",
+            "roles": [
+                "Creo giochi per mobili",
+                "Creo giochi per desktop",
+                "Creo giochi per console",
+                "Creo giochi per il web"
+            ]
+        },
+        "ko": {
+            "localized_name": "박하은",
+            "localized_name_stylized": "<img src='images/svg/logo-small-{theme}.svg' style='width:27px; margin-top:-12px; margin-right:9px;'><strong>{{박}}하은</strong>",
+            "status_message_available_for_freelance": "프리랜서로 일할 수 있습니다!",
+            "roles": [
+                "모바일 게임을 만듭니다",
+                "데스크탑 게임을 만듭니다",
+                "콘솔 게임을 만듭니다",
+                "웹 게임을 만듭니다"
+            ]
+        },
+        "zh": {
+            "localized_name": "朴夏恩",
+            "localized_name_stylized": "<img src='images/svg/logo-small-{theme}.svg' style='width:27px; margin-top:-12px; margin-right:9px;'><strong>{{朴}}夏恩</strong>",
+            "status_message_available_for_freelance": "可以接受外包工作！",
+            "roles": [
+                "我制作手机游戏",
+                "我制作桌面游戏",
+                "我制作主机游戏",
+                "我制作网页游戏"
+            ]
+        },
+        "ar": {
+            "localized_name": "بتول الأحمد",
+            "localized_name_stylized": "<strong>بتول {{الأحمد}}</strong><img src='images/svg/logo-small-{theme}.svg' alt='' style='width:27px; margin-top:-12px; margin-inline-start:9px;'>",
+            "roles": [
+                "مطورة ويب فول ستاك"
+            ],
+            "status_message_available_for_freelance": "متاحة للعمل المستقل"
+        },
+        "de": {
+            "localized_name": "Batul Al Ahmad",
+            "localized_name_stylized": "<img src='images/svg/logo-small-{theme}.svg' style='width:27px; margin-top:-12px; margin-right:9px;'><strong>Batul {{Al Ahmad}}</strong>",
+            "roles": [
+                "Full-Stack-Webentwicklerin"
+            ],
+            "status_message_available_for_freelance": "Verfügbar für freiberufliche Projekte"
+        },
+        "es": {
+            "localized_name": "Batul Al Ahmad",
+            "localized_name_stylized": "<img src='images/svg/logo-small-{theme}.svg' style='width:27px; margin-top:-12px; margin-right:9px;'><strong>Batul {{Al Ahmad}}</strong>",
+            "roles": [
+                "Desarrolladora Web Full Stack"
+            ],
+            "status_message_available_for_freelance": "Disponible para proyectos freelance"
+        }
+    }
+}

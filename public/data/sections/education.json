@@ -1,0 +1,103 @@
+{
+  "title": {
+    "locales": {
+      "ar": {
+        "title_short": "الدورات",
+        "title_short_nav": "الدورات",
+        "title_long_prefix": "لمحة عن",
+        "title_long": "{{الدورات التدريبية}}"
+      },
+      "de": {
+        "title_short": "Kurse",
+        "title_short_nav": "Kurse",
+        "title_long_prefix": "Ein Blick auf",
+        "title_long": "{{Kurse und Weiterbildung}}"
+      },
+      "en": {
+        "title_short": "Courses",
+        "title_short_nav": "Courses",
+        "title_long_prefix": "Explore",
+        "title_long": "{{Courses and Training}}"
+      },
+      "es": {
+        "title_short": "Cursos",
+        "title_short_nav": "Cursos",
+        "title_long_prefix": "Un vistazo a",
+        "title_long": "{{Cursos y formación}}"
+      }
+    }
+  },
+  "articles": [
+    {
+      "id": 1,
+      "component": "ArticleTimeline",
+      "locales": {},
+      "settings": {
+        "order_items_by": "dateStart",
+        "order_items_sort": "desc"
+      },
+      "items": [
+        {
+          "id": 1,
+          "img": "images/flags/devrabic-course.png",
+          "faIcon": "",
+          "faIconColors": { "bg": "", "bgLight": "", "fill": "", "fillLight": "" },
+          "locales": {
+            "ar": {
+              "title": "{{دورات أونلاين}}"
+            },
+            "de": {
+              "title": "{{Onlinekurse}}"
+            },
+            "en": {
+              "title": "{{Online Courses}}"
+            },
+            "es": {
+              "title": "{{Cursos en línea}}"
+            }
+          }
+        },
+        {
+          "id": 2,
+          "img": "images/flags/irad-academy.png",
+          "faIcon": "",
+          "faIconColors": { "bg": "", "bgLight": "", "fill": "", "fillLight": "" },
+          "locales": {
+            "ar": {
+              "title": "دورة في {{أكاديمية إيراد}}"
+            },
+            "de": {
+              "title": "Kurs an der {{IRAD Academy}}"
+            },
+            "en": {
+              "title": "Course at {{IRAD Academy}}"
+            },
+            "es": {
+              "title": "Curso en {{IRAD Academy}}"
+            }
+          }
+        },
+        {
+          "id": 3,
+          "img": "images/content/elzero-web-school.png",
+          "locales": {
+            "ar": { "title": "دروس تطوير الويب — {{Elzero Web School}}" },
+            "de": { "title": "Lektionen zur Webentwicklung — {{Elzero Web School}}" },
+            "en": { "title": "Web Development Lessons — {{Elzero Web School}}" },
+            "es": { "title": "Lecciones de desarrollo web — {{Elzero Web School}}" }
+          }
+        },
+        {
+          "id": 4,
+          "faIcon": "fa-solid fa-graduation-cap",
+          "locales": {
+            "ar": { "title": "{{دروس تطوير الويب}} عبر الإنترنت" },
+            "de": { "title": "Online-Lektionen zur {{Webentwicklung}}" },
+            "en": { "title": "Online {{Web Development}} Lessons" },
+            "es": { "title": "Lecciones de {{desarrollo web}} en línea" }
+          }
+        }
+      ]
+    }
+  ]
+}

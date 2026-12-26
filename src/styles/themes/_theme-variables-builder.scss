@@ -1,0 +1,104 @@
+/**
+ * @author Ryan Balieiro
+ * @description Mixin to build theme color scheme variables.
+ */
+
+
+@mixin build-theme(
+    $isDarkMode,
+
+    $theme-primary,
+    $theme-secondary,
+    $theme-dark,
+    $theme-danger,
+    $theme-muted,
+
+    $theme-background,
+    $theme-background-contrast,
+    $theme-background-contrast-darken,
+    $theme-texts,
+    $theme-texts-inv,
+
+    $theme-mobile-nav-background,
+    $theme-mobile-nav,
+    $theme-mobile-nav-border,
+    $theme-mobile-nav-hover-background,
+    $theme-mobile-nav-hover,
+    $theme-mobile-nav-selected-background,
+    $theme-mobile-nav-selected,
+    $theme-mobile-nav-selected-border,
+
+    $theme-section-background,
+    $theme-card-background,
+    $theme-pop-ups-background,
+    $theme-boards-background,
+    $theme-info-badge-background,
+    $theme-info-badge,
+    $theme-empty,
+
+    $theme-standard-borders,
+    $theme-scrollbar-track,
+    $theme-scrollbar-thumb
+) {
+    --theme-primary: #{$theme-primary};
+    --theme-secondary: #{$theme-secondary};
+    --theme-dark: #{$theme-dark};
+    --theme-danger: #{$theme-danger};
+    --theme-muted: #{$theme-muted};
+
+    --theme-background: #{$theme-background};
+    --theme-background-contrast: #{$theme-background-contrast};
+    --theme-background-contrast-darken: #{$theme-background-contrast-darken};
+    --theme-texts: #{$theme-texts};
+    --theme-texts-inv: #{$theme-texts-inv};
+
+    --theme-mobile-nav-background: #{$theme-mobile-nav-background};
+    --theme-mobile-nav: #{$theme-mobile-nav};
+    --theme-mobile-nav-border: #{$theme-mobile-nav-border};
+    --theme-mobile-nav-hover-background: #{$theme-mobile-nav-hover-background};
+    --theme-mobile-nav-hover: #{$theme-mobile-nav-hover};
+    --theme-mobile-nav-selected-background: #{$theme-mobile-nav-selected-background};
+    --theme-mobile-nav-selected: #{$theme-mobile-nav-selected};
+    --theme-mobile-nav-selected-border: #{$theme-mobile-nav-selected-border};
+
+    --theme-section-background: #{$theme-section-background};
+    --theme-card-background: #{$theme-card-background};
+    --theme-card-background-opacity: var(--theme-card-background);
+
+    --theme-standard-borders: #{$theme-standard-borders};
+    --theme-pop-ups-background: #{$theme-pop-ups-background};
+    --theme-boards-background: #{$theme-boards-background};
+    --theme-info-badge-background: #{$theme-info-badge-background};
+    --theme-info-badge: #{$theme-info-badge};
+    --theme-empty: #{$theme-empty};
+
+    --theme-scrollbar-track: #{$theme-scrollbar-track};
+    --theme-scrollbar-thumb: #{$theme-scrollbar-thumb};
+
+    // Keep existing token names for components, without generating intermediate shades.
+    --theme-invert-filter: #{if($isDarkMode, 1, 0)};
+    --theme-links: var(--theme-texts);
+    --theme-links-hover: var(--theme-primary);
+    --theme-heading: var(--theme-texts);
+    --theme-texts-light-1: var(--theme-texts);
+    --theme-timeline-line-color: var(--theme-standard-borders);
+    @each $name in standard-borders-accent, standard-borders-accent-2,
+        opacity-border, opacity-border-light, opacity-border-accent {
+        --theme-#{$name}: var(--theme-standard-borders);
+    }
+    @each $name in card-background-accent, boards-background-accent, boards-background-accent-inv,
+        section-background-accent, section-background-accent-inv, timeline-line-color-accent {
+        --theme-#{$name}: var(--theme-background);
+    }
+    @for $i from 1 through 16 {
+        --theme-background-darken-#{$i}: var(--theme-background);
+        @each $name in standard-borders, texts, primary, secondary {
+            --theme-#{$name}-#{$i}: var(--theme-#{$name});
+        }
+    }
+
+    --theme-texts-light: var(--theme-texts);
+    --theme-texts-light-2: var(--theme-secondary);
+    --theme-texts-light-3: var(--theme-secondary);
+    --theme-texts-light-4: var(--theme-secondary);
+}

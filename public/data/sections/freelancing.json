@@ -1,0 +1,375 @@
+{
+    "title": {
+        "locales": {
+            "ar": {
+                "title_short": "ماذا أقدّم في تطوير الويب",
+                "title_short_nav": "تطوير الويب",
+                "title_long_prefix": "",
+                "title_long": "ماذا أقدّم في تطوير الويب"
+            },
+            "de": {
+                "title_short": "Was ich in der Webentwicklung anbiete",
+                "title_short_nav": "Webentwicklung",
+                "title_long_prefix": "",
+                "title_long": "Was ich in der Webentwicklung anbiete"
+            },
+            "en": {
+                "title_short": "What I Offer in Web Development",
+                "title_short_nav": "Web Development",
+                "title_long_prefix": "",
+                "title_long": "What I Offer in Web Development"
+            },
+            "es": {
+                "title_short": "Qué ofrezco en desarrollo web",
+                "title_short_nav": "Desarrollo web",
+                "title_long_prefix": "",
+                "title_long": "Qué ofrezco en desarrollo web"
+            }
+        }
+    },
+    "articles": [
+        {
+            "id": 1,
+            "component": "ArticleText",
+            "locales": {},
+            "settings": {
+                "order_items_by": "id",
+                "order_items_sort": "asc"
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "img": "images/content/freelance-page-text-image.png",
+                    "faIcon": "",
+                    "faIconColors": {
+                        "bg": "",
+                        "fill": "",
+                        "fillLight": ""
+                    },
+                    "locales": {
+                        "ar": {
+                            "text": "<p dir=\"rtl\">أنا بتول، مطوّرة ويب <bdi dir=\"ltr\">Full-Stack</bdi>. أعمل على تطوير واجهات المواقع والجزء الخلفي منها، وأطوّر مهاراتي من خلال الدورات والمشاريع العملية.</p>"
+                        },
+                        "de": {
+                            "text": "<p>Ich bin Batul, Full-Stack-Webentwicklerin. Ich entwickle Frontends und Backends für Websites und vertiefe meine Kenntnisse durch Kurse und praktische Projekte.</p>"
+                        },
+                        "en": {
+                            "text": "<p>I'm Batul, a full-stack web developer. I build website frontends and backends, and I develop my skills through courses and hands-on projects.</p>"
+                        },
+                        "es": {
+                            "text": "<p>Soy Batul, desarrolladora web full stack. Desarrollo el frontend y el backend de sitios web y amplío mis conocimientos con cursos y proyectos prácticos.</p>"
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "component": "ArticleTestimonials",
+            "locales": {
+                "ar": {
+                    "title": "مجالات عملي"
+                },
+                "de": {
+                    "title": "Meine Arbeitsbereiche"
+                },
+                "en": {
+                    "title": "Areas of Work"
+                },
+                "es": {
+                    "title": "Áreas de trabajo"
+                }
+            },
+            "settings": {
+                "order_items_by": "id",
+                "order_items_sort": "asc"
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "faIcon": "fa-solid fa-laptop-code",
+                    "faIconColors": {
+                        "bg": "",
+                        "bgLight": "",
+                        "fill": "",
+                        "fillLight": ""
+                    },
+                    "locales": {
+                        "ar": {
+                            "label": "المواقع الشخصية والتجارية",
+                            "title": "مواقع متجاوبة",
+                            "text": "أصمّم مواقع تعرض خدماتك أو أعمالك بوضوح وتعمل على الهواتف وأجهزة الكمبيوتر."
+                        },
+                        "de": {
+                            "label": "Persönliche und geschäftliche Websites",
+                            "title": "Responsive Websites",
+                            "text": "Ich gestalte Websites, die Leistungen oder Arbeiten übersichtlich präsentieren und auf Smartphones und Computern funktionieren."
+                        },
+                        "en": {
+                            "label": "Personal and Business Websites",
+                            "title": "Responsive websites",
+                            "text": "I design sites that clearly present your services or work and adapt to phones and computers."
+                        },
+                        "es": {
+                            "label": "Sitios web personales y comerciales",
+                            "title": "Sitios web adaptables",
+                            "text": "Diseño sitios que presentan con claridad tus servicios o trabajos y se adaptan a móviles y ordenadores."
+                        }
+                    }
+                },
+                {
+                    "id": 2,
+                    "faIcon": "fa-solid fa-bullhorn",
+                    "faIconColors": {
+                        "bg": "",
+                        "bgLight": "",
+                        "fill": "",
+                        "fillLight": ""
+                    },
+                    "locales": {
+                        "ar": {
+                            "label": "صفحات الهبوط",
+                            "title": "صفحات تعريفية وتسويقية",
+                            "text": "أطوّر صفحات تقدّم فكرة أو خدمة وتسهّل على الزائر الوصول إلى الخطوة التالية."
+                        },
+                        "de": {
+                            "label": "Landingpages",
+                            "title": "Informations- und Marketingseiten",
+                            "text": "Ich entwickle Seiten, die eine Idee oder Leistung vorstellen und den nächsten Schritt erleichtern."
+                        },
+                        "en": {
+                            "label": "Landing Pages",
+                            "title": "Informational and marketing pages",
+                            "text": "I build pages that introduce an idea or service and make it easy for visitors to take the next step."
+                        },
+                        "es": {
+                            "label": "Páginas de aterrizaje",
+                            "title": "Páginas informativas y de marketing",
+                            "text": "Desarrollo páginas que presentan una idea o un servicio y facilitan el siguiente paso a los visitantes."
+                        }
+                    }
+                },
+                {
+                    "id": 3,
+                    "faIcon": "fa-solid fa-layer-group",
+                    "faIconColors": {
+                        "bg": "",
+                        "bgLight": "",
+                        "fill": "",
+                        "fillLight": ""
+                    },
+                    "locales": {
+                        "ar": {
+                            "label": "تطبيقات الويب",
+                            "title": "تطوير Full-Stack",
+                            "text": "أربط الواجهات بالخادم وقاعدة البيانات لبناء ميزات مثل تسجيل الدخول والحجز."
+                        },
+                        "de": {
+                            "label": "Webanwendungen",
+                            "title": "Full-Stack-Entwicklung",
+                            "text": "Ich verbinde Benutzeroberflächen mit Server und Datenbank, etwa für Anmeldung und Buchung."
+                        },
+                        "en": {
+                            "label": "Web Applications",
+                            "title": "Full-stack development",
+                            "text": "I connect interfaces to the server and database to support features such as logins and bookings."
+                        },
+                        "es": {
+                            "label": "Aplicaciones web",
+                            "title": "Desarrollo full stack",
+                            "text": "Conecto interfaces con el servidor y la base de datos para funciones como el inicio de sesión y las reservas."
+                        }
+                    }
+                },
+                {
+                    "id": 4,
+                    "faIcon": "fa-solid fa-wrench",
+                    "faIconColors": {
+                        "bg": "",
+                        "bgLight": "",
+                        "fill": "",
+                        "fillLight": ""
+                    },
+                    "locales": {
+                        "ar": {
+                            "label": "تحسين المواقع القائمة",
+                            "title": "الصيانة والتحديث",
+                            "text": "أراجع المواقع القائمة وأحسّن طريقة استخدامها وأعالج المشاكل التي تظهر فيها."
+                        },
+                        "de": {
+                            "label": "Bestehende Websites verbessern",
+                            "title": "Wartung und Aktualisierung",
+                            "text": "Ich überprüfe bestehende Websites, verbessere ihre Bedienbarkeit und behebe Probleme."
+                        },
+                        "en": {
+                            "label": "Website Improvements",
+                            "title": "Maintenance and updates",
+                            "text": "I review existing websites, make them easier to use, and fix issues."
+                        },
+                        "es": {
+                            "label": "Mejoras de sitios web",
+                            "title": "Mantenimiento y actualizaciones",
+                            "text": "Reviso sitios existentes, mejoro su facilidad de uso y corrijo problemas."
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "component": "ArticleInfoList",
+            "settings": {
+                "order_items_by": "id",
+                "order_items_sort": "asc"
+            },
+            "locales": {
+                "ar": {
+                    "title": "ما أقدّمه"
+                },
+                "de": {
+                    "title": "Was ich anbiete"
+                },
+                "en": {
+                    "title": "What I Do"
+                },
+                "es": {
+                    "title": "Qué hago"
+                }
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "faIcon": "fa-solid fa-code",
+                    "faIconColors": {
+                        "bg": "",
+                        "bgLight": "",
+                        "fill": "",
+                        "fillLight": ""
+                    },
+                    "label": null,
+                    "link": {
+                        "href": null,
+                        "tooltipString": null
+                    },
+                    "locales": {
+                        "ar": {
+                            "title": "تطوير واجهات الويب",
+                            "text": "أبني واجهات متجاوبة وسهلة الاستخدام باستخدام HTML وCSS وJavaScript وReact."
+                        },
+                        "de": {
+                            "title": "Web-Frontend entwickeln",
+                            "text": "Ich entwickle responsive, leicht bedienbare Oberflächen mit HTML, CSS, JavaScript und React."
+                        },
+                        "en": {
+                            "title": "Frontend Development",
+                            "text": "I build responsive, easy-to-use interfaces with HTML, CSS, JavaScript, and React."
+                        },
+                        "es": {
+                            "title": "Desarrollo frontend",
+                            "text": "Creo interfaces adaptables y fáciles de usar con HTML, CSS, JavaScript y React."
+                        }
+                    }
+                },
+                {
+                    "id": 2,
+                    "faIcon": "fa-solid fa-server",
+                    "faIconColors": {
+                        "bg": "",
+                        "bgLight": "",
+                        "fill": "",
+                        "fillLight": ""
+                    },
+                    "label": null,
+                    "link": {
+                        "href": null,
+                        "tooltipString": null
+                    },
+                    "locales": {
+                        "ar": {
+                            "title": "تطوير الجزء الخلفي",
+                            "text": "أطوّر منطق الخادم وواجهات API باستخدام Node.js وExpress.js."
+                        },
+                        "de": {
+                            "title": "Backend entwickeln",
+                            "text": "Ich entwickle Serverlogik und APIs mit Node.js und Express.js."
+                        },
+                        "en": {
+                            "title": "Backend Development",
+                            "text": "I build server-side logic and APIs with Node.js and Express.js."
+                        },
+                        "es": {
+                            "title": "Desarrollo backend",
+                            "text": "Desarrollo la lógica del servidor y APIs con Node.js y Express.js."
+                        }
+                    }
+                },
+                {
+                    "id": 3,
+                    "faIcon": "fa-solid fa-database",
+                    "faIconColors": {
+                        "bg": "",
+                        "bgLight": "",
+                        "fill": "",
+                        "fillLight": ""
+                    },
+                    "label": null,
+                    "link": {
+                        "href": null,
+                        "tooltipString": null
+                    },
+                    "locales": {
+                        "ar": {
+                            "title": "قواعد البيانات",
+                            "text": "أصمّم قواعد بيانات SQL وأربطها بتطبيقات الويب لتنظيم البيانات واسترجاعها."
+                        },
+                        "de": {
+                            "title": "Datenbanken",
+                            "text": "Ich entwerfe SQL-Datenbanken und binde sie an Webanwendungen an, damit Daten gespeichert und abgerufen werden können."
+                        },
+                        "en": {
+                            "title": "Databases",
+                            "text": "I design SQL databases and connect them to web applications to store and retrieve data."
+                        },
+                        "es": {
+                            "title": "Bases de datos",
+                            "text": "Diseño bases de datos SQL y las conecto a aplicaciones web para guardar y recuperar datos."
+                        }
+                    }
+                },
+                {
+                    "id": 4,
+                    "faIcon": "fa-solid fa-bug",
+                    "faIconColors": {
+                        "bg": "",
+                        "bgLight": "",
+                        "fill": "",
+                        "fillLight": ""
+                    },
+                    "label": null,
+                    "link": {
+                        "href": null,
+                        "tooltipString": null
+                    },
+                    "locales": {
+                        "ar": {
+                            "title": "تتبّع الأخطاء وإصلاحها",
+                            "text": "أعيد إنتاج المشكلة، وأحدّد سببها، وأختبر الحل بعد إصلاحها."
+                        },
+                        "de": {
+                            "title": "Fehler finden und beheben",
+                            "text": "Ich reproduziere Fehler, ermittle ihre Ursache und teste die Korrektur."
+                        },
+                        "en": {
+                            "title": "Debugging",
+                            "text": "I reproduce issues, trace their cause, and test the fix."
+                        },
+                        "es": {
+                            "title": "Detección y corrección de errores",
+                            "text": "Reproduzco los errores, identifico su causa y pruebo la solución."
+                        }
+                    }
+                }
+            ]
+        }
+    ]
+}

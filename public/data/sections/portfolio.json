@@ -1,0 +1,197 @@
+{
+    "title": {
+        "locales": {
+            "ar": {
+                "title_short": "المشاريع",
+                "title_short_nav": "المشاريع",
+                "title_long_prefix": "تصفّح",
+                "title_long": "{{مشاريعي}}"
+            },
+            "de": {
+                "title_short": "Projekte",
+                "title_short_nav": "Projekte",
+                "title_long_prefix": "Entdecke",
+                "title_long": "meine {{Projekte}}"
+            },
+            "en": {
+                "title_short": "Projects",
+                "title_short_nav": "Projects",
+                "title_long_prefix": "Browse",
+                "title_long": "my {{projects}}"
+            },
+            "es": {
+                "title_short": "Proyectos",
+                "title_short_nav": "Proyectos",
+                "title_long_prefix": "Explora",
+                "title_long": "mis {{proyectos}}"
+            }
+        }
+    },
+    "articles": [
+        {
+            "id": 1,
+            "component": "ArticlePortfolio",
+            "locales": {
+                "ar": {
+                    "category_all": "الكل",
+                    "category_web": "الويب"
+                },
+                "de": {
+                    "category_all": "Alle",
+                    "category_web": "Web"
+                },
+                "en": {
+                    "category_all": "All",
+                    "category_web": "Web"
+                },
+                "es": {
+                    "category_all": "Todos",
+                    "category_web": "Web"
+                }
+            },
+            "settings": {
+                "categorize_by": [
+                    "category_web"
+                ],
+                "order_items_by": "id",
+                "order_items_sort": "asc"
+            },
+            "items": [
+                {
+                    "id": 1,
+                    "categoryId": "category_web",
+                    "img": "images/content/luxe-catalog-cover.jpg",
+                    "imageLayout": "cover",
+                    "locales": {
+                        "ar": {
+                            "title": "LUXE",
+                            "tags": [
+                                "مكتمل"
+                            ],
+                            "text": "واجهة متجر عطور تعرض مجموعة المنتجات، مع فلترة حسب الماركة وسلّة تسوّق."
+                        },
+                        "de": {
+                            "title": "LUXE",
+                            "tags": [
+                                "Abgeschlossen"
+                            ],
+                            "text": "Eine Parfümshop-Oberfläche mit Produktkatalog, Markenfiltern und Warenkorb."
+                        },
+                        "en": {
+                            "title": "LUXE",
+                            "tags": [
+                                "Completed"
+                            ],
+                            "text": "A perfume storefront with a product catalog, brand filters, and a shopping cart."
+                        },
+                        "es": {
+                            "title": "LUXE",
+                            "tags": [
+                                "Completado"
+                            ],
+                            "text": "Una tienda de perfumes con catálogo de productos, filtros por marca y carrito."
+                        }
+                    },
+                    "preview": {
+                        "links": [
+                            {
+                                "href": "https://luxury-perfumes-six.vercel.app/",
+                                "tooltipString": "open_website",
+                                "faIcon": "fa-solid fa-arrow-up-right-from-square"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": 2,
+                    "categoryId": "category_web",
+                    "img": "images/content/crispy-chicken.png",
+                    "imageLayout": "cover",
+                    "locales": {
+                        "ar": {
+                            "title": "Crispy Chicken",
+                            "text": "موقع مطعم يتيح تصفّح قائمة الطعام ومقارنة الأسعار وإضافة الوجبات إلى السلّة وإرسال الطلب عبر واتساب."
+                        },
+                        "de": {
+                            "title": "Crispy Chicken",
+                            "text": "Auf der Restaurantwebsite können Gäste die Speisekarte durchstöbern, Preise vergleichen, Gerichte in den Warenkorb legen und per WhatsApp bestellen."
+                        },
+                        "en": {
+                            "title": "Crispy Chicken",
+                            "text": "A restaurant website where visitors can browse the menu, compare prices, add meals to their cart and order via WhatsApp."
+                        },
+                        "es": {
+                            "title": "Crispy Chicken",
+                            "text": "Sitio web de un restaurante donde se puede consultar la carta, comparar precios, añadir platos al carrito y hacer el pedido por WhatsApp."
+                        }
+                    },
+                    "preview": {
+                        "links": [
+                            {
+                                "href": "https://crispy-chicken-gamma.vercel.app/",
+                                "tooltipString": "open_website",
+                                "faIcon": "fa-solid fa-arrow-up-right-from-square"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": 3,
+                    "categoryId": "category_web",
+                    "img": "images/content/carepoint.png",
+                    "imageLayout": "cover",
+                    "locales": {
+                        "ar": {
+                            "title": "CarePoint",
+                            "tags": [
+                                "مشروع التخرج – قيد العمل",
+                                "React",
+                                "JavaScript",
+                                "Node.js",
+                                "Express",
+                                "PostgreSQL"
+                            ],
+                            "text": "أعمل حاليًا على تطوير مشروع تخرجي CarePoint، وهو نظام إلكتروني لحجز المواعيد الطبية وإدارة حسابات الأطباء والمرضى، أطبق من خلاله المهارات التي اكتسبتها في تطوير الويب Full Stack."
+                        },
+                        "en": {
+                            "title": "CarePoint",
+                            "tags": [
+                                "Graduation project – In progress",
+                                "React",
+                                "JavaScript",
+                                "Node.js",
+                                "Express",
+                                "PostgreSQL"
+                            ],
+                            "text": "I’m developing CarePoint for my graduation project. It’s a web application for booking medical appointments and managing doctor and patient accounts. The project lets me put my full-stack development skills into practice."
+                        },
+                        "de": {
+                            "title": "CarePoint",
+                            "tags": [
+                                "Abschlussprojekt – In Arbeit",
+                                "React",
+                                "JavaScript",
+                                "Node.js",
+                                "Express",
+                                "PostgreSQL"
+                            ],
+                            "text": "Für mein Abschlussprojekt entwickle ich CarePoint, eine Webanwendung zur Buchung von Arztterminen und zur Verwaltung von Arzt- und Patientenkonten. Dabei setze ich meine Kenntnisse in der Full-Stack-Webentwicklung ein."
+                        },
+                        "es": {
+                            "title": "CarePoint",
+                            "tags": [
+                                "Proyecto de fin de estudios – En desarrollo",
+                                "React",
+                                "JavaScript",
+                                "Node.js",
+                                "Express",
+                                "PostgreSQL"
+                            ],
+                            "text": "Estoy desarrollando CarePoint como proyecto de fin de estudios. Es una aplicación web para reservar citas médicas y gestionar las cuentas de médicos y pacientes. Con este proyecto pongo en práctica mis conocimientos de desarrollo web full stack."
+                        }
+                    }
+                }
+            ]
+        }
+    ]
+}
