@@ -70,7 +70,7 @@ function ArticleContactFormContent({ dataWrapper, selectedItemCategoryId, setSho
     const email = fieldsBundle?.email
     const subject = fieldsBundle?.subject
     const message = fieldsBundle?.message
-    const emailDisplay = utils.storage.getWindowVariable(id + "-email")
+    const emailDisplay = email || utils.storage.getWindowVariable(id + "-email")
     const didSubmit = status === ArticleContactForm.Status.SUBMITTED
 
     const errorMessage = validationError ?
@@ -78,11 +78,10 @@ function ArticleContactFormContent({ dataWrapper, selectedItemCategoryId, setSho
         null
 
     useEffect(() => {
-        const form = document.getElementById(id)
 
         switch (status) {
             case ArticleContactForm.Status.WAITING_FOR_SUBMISSION:
-                form?.reset()
+
                 utils.storage.setWindowVariable(id, null)
                 utils.storage.setWindowVariable(id + "-email", null)
                 setShouldHideTitle(false)
@@ -102,20 +101,17 @@ function ArticleContactFormContent({ dataWrapper, selectedItemCategoryId, setSho
     }
 
     const _onSubmit = async (e) => {
+        e.preventDefault()
         if(status !== ArticleContactForm.Status.WAITING_FOR_SUBMISSION)
             return
 
-        e.preventDefault && e.preventDefault()
         e.stopPropagation && e.stopPropagation()
-        navigation.forceScrollToTop()
+
 
         const apiValidation = api.validators.validateEmailRequest(name, email, subject, message)
         if(!apiValidation.success) {
-            feedbacks.setActivitySpinnerVisible(true, dataWrapper.uniqueId, language.getString("sending_message"))
-            setTimeout(() => {
-                setValidationError(apiValidation)
-                feedbacks.setActivitySpinnerVisible(false, dataWrapper.uniqueId)
-            }, 300)
+            setValidationError(apiValidation)
+            document.getElementById(id)?.scrollIntoView({block: "nearest"})
             return
         }
 
@@ -123,20 +119,12 @@ function ArticleContactFormContent({ dataWrapper, selectedItemCategoryId, setSho
         setStatus(ArticleContactForm.Status.SUBMITTING)
         feedbacks.setActivitySpinnerVisible(true, dataWrapper.uniqueId, language.getString("sending_message"))
 
-        const fakeEmailRequests = utils.storage.getWindowVariable("fakeEmailRequests") || false
-
-        let apiResponse
-        if(!fakeEmailRequests) {
-            apiResponse = await api.handlers.sendEmailRequest(
-                apiValidation.bundle,
-                dataWrapper.settings.emailJsPublicKey,
-                dataWrapper.settings.emailJsServiceId,
-                dataWrapper.settings.emailJsTemplateId,
-            )
-        }
-        else {
-            apiResponse = await api.handlers.dummyRequest()
-        }
+        const apiResponse = await api.handlers.sendEmailRequest(
+            apiValidation.bundle,
+            dataWrapper.settings.emailJsPublicKey,
+            dataWrapper.settings.emailJsServiceId,
+            dataWrapper.settings.emailJsTemplateId,
+        )
 
         feedbacks.setActivitySpinnerVisible(false, dataWrapper.uniqueId)
         _onApiResponse(apiResponse?.success)
@@ -146,6 +134,7 @@ function ArticleContactFormContent({ dataWrapper, selectedItemCategoryId, setSho
     const _onApiResponse = (success) => {
         if(!success) {
             setStatus(ArticleContactForm.Status.WAITING_FOR_SUBMISSION)
+            setValidationError({errorCode: constants.ErrorCodes.MESSAGE_SUBMIT_FAILED})
             feedbacks.displayNotification(
                 language.getString("error"),
                 language.getString(constants.ErrorCodes.MESSAGE_SUBMIT_FAILED),
@@ -153,6 +142,7 @@ function ArticleContactFormContent({ dataWrapper, selectedItemCategoryId, setSho
             )
         }
         else {
+            navigation.forceScrollToTop()
             setStatus(ArticleContactForm.Status.SUBMITTED)
         }
     }

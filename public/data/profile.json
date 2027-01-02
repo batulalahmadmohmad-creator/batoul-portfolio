@@ -10,7 +10,7 @@
             "localized_name": "Batul Al Ahmad",
             "localized_name_stylized": "<img src='images/svg/logo-small-{theme}.svg' style='width:27px; margin-top:-12px; margin-right:9px;'><strong>Batul {{Al Ahmad}}</strong>",
             "roles": [
-                "Full Stack Web Developer"
+                "Web Developer"
             ],
             "status_message_available_for_freelance": "Available for freelance work"
         },
@@ -49,7 +49,7 @@
             "localized_name": "بتول الأحمد",
             "localized_name_stylized": "<strong>بتول {{الأحمد}}</strong><img src='images/svg/logo-small-{theme}.svg' alt='' style='width:27px; margin-top:-12px; margin-inline-start:9px;'>",
             "roles": [
-                "مطورة ويب فول ستاك"
+                "مطورة ويب"
             ],
             "status_message_available_for_freelance": "متاحة للعمل المستقل"
         },
@@ -57,7 +57,7 @@
             "localized_name": "Batul Al Ahmad",
             "localized_name_stylized": "<img src='images/svg/logo-small-{theme}.svg' style='width:27px; margin-top:-12px; margin-right:9px;'><strong>Batul {{Al Ahmad}}</strong>",
             "roles": [
-                "Full-Stack-Webentwicklerin"
+                "Webentwicklerin"
             ],
             "status_message_available_for_freelance": "Verfügbar für freiberufliche Projekte"
         },
@@ -65,7 +65,7 @@
             "localized_name": "Batul Al Ahmad",
             "localized_name_stylized": "<img src='images/svg/logo-small-{theme}.svg' style='width:27px; margin-top:-12px; margin-right:9px;'><strong>Batul {{Al Ahmad}}</strong>",
             "roles": [
-                "Desarrolladora Web Full Stack"
+                "Desarrolladora Web"
             ],
             "status_message_available_for_freelance": "Disponible para proyectos freelance"
         }

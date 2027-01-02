@@ -29,7 +29,7 @@ const validators = {
         const minWordCountForMessage = 3
 
         const validations = [
-            { errorCode: constants.ErrorCodes.VALIDATION_EMPTY_FIELDS,      errorCondition: !name || !email || !subject || !message },
+            { errorCode: constants.ErrorCodes.VALIDATION_EMPTY_FIELDS,      errorCondition: ![name, email, subject, message].every(value => value?.trim()) },
             { errorCode: constants.ErrorCodes.VALIDATION_EMAIL,             errorCondition: !utils.validation.validateEmail(email) },
             { errorCode: constants.ErrorCodes.VALIDATION_MESSAGE_LENGTH,    errorCondition: !utils.validation.isLongerThan(message, minWordCountForMessage),    messageParameter: minWordCountForMessage + 1},
             { errorCode: constants.ErrorCodes.VALIDATION_MESSAGE_SPAM,      errorCondition: utils.validation.isSpam(message) },
@@ -56,18 +56,6 @@ const validators = {
 
 const handlers = {
     /**
-     * @return {Promise<{success: (*|boolean)}>}
-     */
-    dummyRequest: async () => {
-        await new Promise((resolve) => setTimeout(resolve, 700))
-        window._dummyRequestSuccess = !window._dummyRequestSuccess
-
-        return {
-            success: window._dummyRequestSuccess
-        }
-    },
-
-    /**
      * @param {Object} validationBundle
      * @param {String} publicKey
      * @param {String} serviceId
@@ -75,13 +63,13 @@ const handlers = {
      * @return {Promise<{success: boolean}>}
      */
     sendEmailRequest: async (validationBundle, publicKey, serviceId, templateId) => {
-        emailjs.init(publicKey)
+        if(!publicKey || !serviceId || !templateId) return {success: false}
 
         const response = {success: false}
 
         try {
-            const result = await emailjs.send(serviceId, templateId, validationBundle)
-            response.success = result.status === 200
+            const result = await emailjs.send(serviceId, templateId, validationBundle, {publicKey})
+            response.success = result.status === 200 && result.text === "OK"
         } catch (error) {
             response.success = false
         }

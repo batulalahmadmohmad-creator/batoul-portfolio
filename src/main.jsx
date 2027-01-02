@@ -75,7 +75,6 @@ const AppEssentialsWrapper = ({children}) => {
     const _applyDeveloperSettings = (settings) => {
         const developerSettings = settings?.developerSettings
         const debugMode = developerSettings?.debugMode
-        const fakeEmailRequests = developerSettings?.fakeEmailRequests
         const stayOnThePreloaderScreen = developerSettings?.stayOnThePreloaderScreen
 
         if(constants.PRODUCTION_MODE)
@@ -86,11 +85,6 @@ const AppEssentialsWrapper = ({children}) => {
             settings.templateSettings.backgroundStyle = "plain"
             utils.storage.setWindowVariable("suspendAnimations", true)
             utils.log.warn("DataProvider", "Debug Mode is enabled, so transitions and animated content—such as the preloader screen, background animations, and role text typing—will be skipped. You can disable it manually on settings.json or by running the app on PROD_MODE, which disables it by default.")
-        }
-
-        if(fakeEmailRequests) {
-            utils.storage.setWindowVariable("fakeEmailRequests", true)
-            utils.log.warn("DataProvider", "Fake email requests are enabled. This is only for development purposes and will be disabled automatically in production.")
         }
 
         if(stayOnThePreloaderScreen) {

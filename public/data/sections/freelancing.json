@@ -48,16 +48,16 @@
                     },
                     "locales": {
                         "ar": {
-                            "text": "<p dir=\"rtl\">أنا بتول، مطوّرة ويب <bdi dir=\"ltr\">Full-Stack</bdi>. أعمل على تطوير واجهات المواقع والجزء الخلفي منها، وأطوّر مهاراتي من خلال الدورات والمشاريع العملية.</p>"
+                            "text": "<p dir=\"rtl\">أنا بتول، مطورة ويب. أعمل على تطوير واجهات المواقع والجزء الخلفي منها، وأطوّر مهاراتي من خلال الدورات والمشاريع العملية.</p>"
                         },
                         "de": {
-                            "text": "<p>Ich bin Batul, Full-Stack-Webentwicklerin. Ich entwickle Frontends und Backends für Websites und vertiefe meine Kenntnisse durch Kurse und praktische Projekte.</p>"
+                            "text": "<p>Ich bin Batul, Webentwicklerin. Ich entwickle Frontends und Backends für Websites und vertiefe meine Kenntnisse durch Kurse und praktische Projekte.</p>"
                         },
                         "en": {
-                            "text": "<p>I'm Batul, a full-stack web developer. I build website frontends and backends, and I develop my skills through courses and hands-on projects.</p>"
+                            "text": "<p>I'm Batul, a Web Developer. I build website frontends and backends, and I develop my skills through courses and hands-on projects.</p>"
                         },
                         "es": {
-                            "text": "<p>Soy Batul, desarrolladora web full stack. Desarrollo el frontend y el backend de sitios web y amplío mis conocimientos con cursos y proyectos prácticos.</p>"
+                            "text": "<p>Soy Batul, Desarrolladora Web. Desarrollo el frontend y el backend de sitios web y amplío mis conocimientos con cursos y proyectos prácticos.</p>"
                         }
                     }
                 }

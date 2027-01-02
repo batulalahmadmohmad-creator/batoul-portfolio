@@ -1,71 +1,33 @@
 {
-  "title": {
-    "locales": {
-        "ar": {
-            "title_short": "التواصل",
-            "title_short_nav": "التواصل",
-            "title_long_prefix": "يسعدني أن",
-            "title_long": "{{تتواصل معي}}"
-        },
-        "de": {
-            "title_short": "Kontakt",
-            "title_short_nav": "Kontakt",
-            "title_long_prefix": "Ich freue mich auf deine Nachricht",
-            "title_long": "{{Kontaktiere}} mich"
-        },
-        "en": {
-            "title_short": "Contact",
-            "title_short_nav": "Contact",
-            "title_long_prefix": "Don't hesitate to",
-            "title_long": "{{Contact}} Me"
-        },
-        "es": {
-            "title_short": "Contacto",
-            "title_short_nav": "Contacto",
-            "title_long_prefix": "No dudes en",
-            "title_long": "{{contactarme}}"
-        }
-    }
-},  
-        
-    
-    "articles": [
-        {
-            "id": 1,
-            "component": "ArticleContactForm",
-            "settings": {
-                "email_js_public_key": "tzObcsmOwHvPy6Rhp",
-                "email_js_service_id": "service_4h8g7vb",
-                "email_js_template_id": "template_react"
+    "title": {
+        "locales": {
+            "ar": {
+                "title_short": "لنعمل معاً على {{مشروعك القادم}}",
+                "title_short_nav": "التواصل",
+                "title_long_prefix": "",
+                "title_long": "لنعمل معاً على {{مشروعك القادم}}"
             },
-            "locales": {
-    "ar": {
-        "contact_thank_you_title": "{{شكرًا}} لتواصلك!",
-        "contact_thank_you_body": "وصلتني رسالتك وسأتواصل معك قريبًا. أشكرك على وقتك!",
-        "contact_thank_you_footer": "سأرسل الرد إلى بريدك الإلكتروني {{$email}}",
-        "title": "أرسل لي {{رسالة}}"
+            "de": {
+                "title_short": "Lass uns gemeinsam an {{deinem nächsten Projekt}} arbeiten",
+                "title_short_nav": "Kontakt",
+                "title_long_prefix": "",
+                "title_long": "Lass uns gemeinsam an {{deinem nächsten Projekt}} arbeiten"
+            },
+            "en": {
+                "title_short": "Let’s work together on {{your next project}}",
+                "title_short_nav": "Contact",
+                "title_long_prefix": "",
+                "title_long": "Let’s work together on {{your next project}}"
+            },
+            "es": {
+                "title_short": "Trabajemos juntos en {{tu próximo proyecto}}",
+                "title_short_nav": "Contacto",
+                "title_long_prefix": "",
+                "title_long": "Trabajemos juntos en {{tu próximo proyecto}}"
+            }
+        }
     },
-    "de": {
-        "contact_thank_you_title": "{{Danke}} für deine Nachricht!",
-        "contact_thank_you_body": "Ich habe deine Nachricht erhalten und melde mich bald bei dir.",
-        "contact_thank_you_footer": "Ich antworte dir an diese E-Mail-Adresse: {{$email}}",
-        "title": "Schreib mir eine {{Nachricht}}"
-    },
-    "en": {
-        "contact_thank_you_title": "{{Thanks}} for the contact!",
-        "contact_thank_you_body": "Your message has been received, and I'll be reaching out to you soon. I appreciate your time and look forward to connecting with you!",
-        "contact_thank_you_footer": "The reply will be sent to your email address: {{$email}}",
-        "title": "Send me a {{message}}"
-    },
-    "es": {
-        "contact_thank_you_title": "¡{{Gracias}} por escribirme!",
-        "contact_thank_you_body": "He recibido tu mensaje y te responderé pronto.",
-        "contact_thank_you_footer": "Te responderé a esta dirección de correo: {{$email}}",
-        "title": "Envíame un {{mensaje}}"
-    }
-},
-            "items": null
-        },
+    "articles": [
         {
             "id": 2,
             "component": "ArticleInfoList",
@@ -74,51 +36,54 @@
                 "order_items_sort": "asc"
             },
             "locales": {
-    "ar": {
-        "title": "أو اختر {{وسيلة تواصل أخرى}}"
-    },
-    "de": {
-        "title": "Oder wähle einen {{anderen Kontaktweg}}"
-    },
-    "en": {
-        "title": "Or if you {{prefer}}..."
-    },
-    "es": {
-        "title": "O elige {{otra forma de contacto}}"
-    }
-},
+                "ar": {
+                    "title": "{{تواصل مباشر}}"
+                },
+                "de": {
+                    "title": "{{Direkter Kontakt}}"
+                },
+                "en": {
+                    "title": "{{Contact me directly}}"
+                },
+                "es": {
+                    "title": "{{Contacto directo}}"
+                }
+            },
             "items": [
-
-                {
-    "id": 7,
-    "faIcon": "fa-brands fa-whatsapp",
-    "label": "WhatsApp",
-    "link": {
-        "href": "https://wa.me/491799040989"
-    },
-    "locales": {
-        "ar": { "title": "واتساب" },
-        "de": { "title": "WhatsApp" },
-        "en": { "title": "WhatsApp" },
-        "es": { "title": "WhatsApp" }
-    }
-},
                 {
                     "id": 1,
+                    "faIcon": "fa-brands fa-whatsapp",
+                    "label": "+49 179 9040989",
+                    "link": {
+                        "href": "https://wa.me/491799040989"
+                    },
+                    "locales": {
+                        "ar": {
+                            "title": "واتساب"
+                        },
+                        "de": {
+                            "title": "WhatsApp"
+                        },
+                        "en": {
+                            "title": "WhatsApp"
+                        },
+                        "es": {
+                            "title": "WhatsApp"
+                        }
+                    }
+                },
+                {
+                    "id": 2,
                     "faIcon": "fa-solid fa-phone",
                     "faIconColors": {
                         "bg": "",
                         "fill": ""
                     },
-                    "label": "491799040989",
+                    "label": "+49 179 9040989",
                     "link": {
                         "href": "tel:+491799040989",
                         "tooltipString": "call_me"
-
-
                     },
-                    
-                    
                     "copyToClipboardButton": true,
                     "locales": {
                         "en": {
@@ -128,7 +93,7 @@
                             "title": "Telefon"
                         },
                         "es": {
-                            "title": "telefono"
+                            "title": "Teléfono"
                         },
                         "ar": {
                             "title": "الهاتف"
@@ -136,7 +101,7 @@
                     }
                 },
                 {
-                    "id": 2,
+                    "id": 3,
                     "faIcon": "fa-solid fa-envelope",
                     "faIconColors": {
                         "bg": "",
@@ -164,13 +129,13 @@
                     }
                 },
                 {
-                    "id": 3,
+                    "id": 4,
                     "faIcon": "fa-brands fa-linkedin",
                     "faIconColors": {
                         "bg": "",
                         "fill": ""
                     },
-                    "label": "@batulalahmad",
+                    "label": "Batoul Al Ahmad",
                     "link": {
                         "href": "https://www.linkedin.com/in/batoul-al-ahmad-39942443a",
                         "tooltipString": "open_website"
@@ -200,7 +165,7 @@
                     },
                     "label": "@batul_al11",
                     "link": {
-                        "href": "https://instagram.com/batul_al11",
+                        "href": "https://www.instagram.com/batul_al11/",
                         "tooltipString": "open_website"
                     },
                     "copyToClipboardButton": false,
@@ -220,6 +185,42 @@
                     }
                 }
             ]
+        },
+        {
+            "id": 1,
+            "component": "ArticleContactForm",
+            "settings": {
+                "email_js_public_key": "tzObcsmOwHvPy6Rhp",
+                "email_js_service_id": "service_4h8g7vb",
+                "email_js_template_id": "template_react"
+            },
+            "locales": {
+                "ar": {
+                    "contact_thank_you_title": "{{شكرًا}} لتواصلك!",
+                    "contact_thank_you_body": "تم إرسال رسالتك بنجاح.",
+                    "contact_thank_you_footer": "سأرسل الرد إلى بريدك الإلكتروني {{$email}}",
+                    "title": "أرسل لي {{رسالة}}"
+                },
+                "de": {
+                    "contact_thank_you_title": "{{Danke}} für deine Nachricht!",
+                    "contact_thank_you_body": "Deine Nachricht wurde erfolgreich gesendet.",
+                    "contact_thank_you_footer": "Ich antworte dir an diese E-Mail-Adresse: {{$email}}",
+                    "title": "Schreib mir eine {{Nachricht}}"
+                },
+                "en": {
+                    "contact_thank_you_title": "{{Thank you}} for getting in touch!",
+                    "contact_thank_you_body": "Your message was sent successfully.",
+                    "contact_thank_you_footer": "The reply will be sent to your email address: {{$email}}",
+                    "title": "Send me a {{message}}"
+                },
+                "es": {
+                    "contact_thank_you_title": "¡{{Gracias}} por escribirme!",
+                    "contact_thank_you_body": "Tu mensaje se ha enviado correctamente.",
+                    "contact_thank_you_footer": "Te responderé a esta dirección de correo: {{$email}}",
+                    "title": "Envíame un {{mensaje}}"
+                }
+            },
+            "items": null
         }
     ]
 }

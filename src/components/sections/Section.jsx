@@ -55,6 +55,21 @@ function SectionRenderer({ section, status, shouldResetScroll, setShouldResetScr
     const layoutConstraints = viewport.getLayoutConstraints()
     const canToggleFullscreen = layoutConstraints.canToggleFullscreen
 
+    useEffect(() => {
+        if (!window.IntersectionObserver || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return
+        const observer = new IntersectionObserver(entries => {
+            for (const entry of entries) {
+                if (!entry.isIntersecting) continue
+                entry.target.classList.add("entered-view")
+                observer.unobserve(entry.target)
+            }
+        })
+        document.getElementById(`section-${section.id}`)
+            .querySelectorAll(".article-text-item, .article-portfolio-item, .article-timeline-item, .article-stack-item, .article-info-list-item, .contact-option, .article-contact-form, .article-thread-item, .article-skills-item")
+            .forEach(element => observer.observe(element))
+        return () => observer.disconnect()
+    }, [section.id])
+
     const statusClassName = `section-${status}`
 
     return (

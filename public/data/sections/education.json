@@ -2,28 +2,28 @@
   "title": {
     "locales": {
       "ar": {
-        "title_short": "الدورات",
-        "title_short_nav": "الدورات",
+        "title_short": "الكورسات",
+        "title_short_nav": "الكورسات",
         "title_long_prefix": "لمحة عن",
-        "title_long": "{{الدورات التدريبية}}"
+        "title_long": "{{الكورسات}}"
       },
       "de": {
         "title_short": "Kurse",
         "title_short_nav": "Kurse",
         "title_long_prefix": "Ein Blick auf",
-        "title_long": "{{Kurse und Weiterbildung}}"
+        "title_long": "{{Kurse}}"
       },
       "en": {
         "title_short": "Courses",
         "title_short_nav": "Courses",
         "title_long_prefix": "Explore",
-        "title_long": "{{Courses and Training}}"
+        "title_long": "{{Courses}}"
       },
       "es": {
         "title_short": "Cursos",
         "title_short_nav": "Cursos",
         "title_long_prefix": "Un vistazo a",
-        "title_long": "{{Cursos y formación}}"
+        "title_long": "{{Cursos}}"
       }
     }
   },
@@ -44,7 +44,7 @@
           "faIconColors": { "bg": "", "bgLight": "", "fill": "", "fillLight": "" },
           "locales": {
             "ar": {
-              "title": "{{دورات أونلاين}}"
+              "title": "{{كورسات أونلاين}}"
             },
             "de": {
               "title": "{{Onlinekurse}}"
@@ -64,16 +64,16 @@
           "faIconColors": { "bg": "", "bgLight": "", "fill": "", "fillLight": "" },
           "locales": {
             "ar": {
-              "title": "دورة في {{أكاديمية إيراد}}"
+              "title": "{{أكاديمية إراد}} – Full Stack Web Development"
             },
             "de": {
-              "title": "Kurs an der {{IRAD Academy}}"
+              "title": "{{IRAD Academy}} – Full Stack Web Development"
             },
             "en": {
-              "title": "Course at {{IRAD Academy}}"
+              "title": "{{IRAD Academy}} – Full Stack Web Development"
             },
             "es": {
-              "title": "Curso en {{IRAD Academy}}"
+              "title": "{{IRAD Academy}} – Full Stack Web Development"
             }
           }
         },

@@ -25,8 +25,16 @@ function ArticleInfoList({ dataWrapper, id }) {
                  className={`article-info-list`}
                  selectedItemCategoryId={selectedItemCategoryId}
                  setSelectedItemCategoryId={setSelectedItemCategoryId}>
-            <ArticleInfoListItems dataWrapper={dataWrapper}
-                                  selectedItemCategoryId={selectedItemCategoryId}/>
+            {dataWrapper.sectionId === "contact" ? (
+                <div className="contact-options">
+                    {dataWrapper.getOrderedItemsFilteredBy(null).map(item => (
+                        <ContactOption key={item.id} item={item}/>
+                    ))}
+                </div>
+            ) : (
+                <ArticleInfoListItems dataWrapper={dataWrapper}
+                                      selectedItemCategoryId={selectedItemCategoryId}/>
+            )}
         </Article>
     )
 }
@@ -135,6 +143,24 @@ function ArticleInfoListItem({ itemWrapper}) {
                     )}
                 </div>
             </div>
+        </div>
+    )
+}
+
+function ContactOption({item}) {
+    const href = item.link.href
+    return (
+        <div className="contact-option">
+            <a href={href} target={href.startsWith("https:") ? "_blank" : undefined}
+               rel="noopener noreferrer">
+                <i className={item.faIcon} aria-hidden="true"/>
+                <span>
+                    <strong className="text-5">{item.locales.title}</strong>
+                    <bdi dir="ltr" className="text-3">{item.label}</bdi>
+                </span>
+                {!item.copyToClipboardButton && <i className="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"/>}
+            </a>
+            {item.copyToClipboardButton && <CopyButton text={href.split(":")[1]}/>}
         </div>
     )
 }
